@@ -1,0 +1,39 @@
+PAINEL DA UNIDADE - EPROC - CORREIÇÃO (versão 1.34)
+============================================================
+
+ESTA VERSÃO
+- É a versão para uso nas correições: igual à versão de ajuste ("Painel da Unidade – eproc (CGJ)"),
+  com a mesma coleta, os mesmos cálculos, o mesmo painel e o mesmo relatório, mas SEM o quadro
+  "Diagnóstico para ajuste do painel" e sem o botão "Copiar diagnóstico".
+- As duas podem ficar instaladas no mesmo navegador. Cada uma guarda os próprios dados: a coleta
+  feita numa não aparece na outra.
+- No eproc, os botões desta versão ficam um pouco acima dos da versão de ajuste e têm a etiqueta
+  "Correição".
+- Somente leitura: consulta e pesquisa no eproc; não movimenta processos, não altera regras nem
+  envia formulários de alteração. Os dados ficam só neste navegador.
+- Recomenda-se a avaliação pela área de TI e segurança da informação antes do uso oficial.
+
+O QUE FAZ
+- Ao abrir o eproc, aparecem no canto inferior direito os botões "Nova coleta" e "Abrir último relatório".
+- A extensão abre em segundo plano, SOMENTE PARA LEITURA, algumas telas que já estão no menu do
+  seu perfil (Localizadores do Órgão, Lista de Processos por Localizador, Histórico de Processos
+  por Localizador, Relatório Geral, Relatório da Movimentação, Estatística de Minutas etc.).
+- Usa a sessão que você já abriu: não pede nem guarda senha.
+- Os dados ficam apenas neste navegador (armazenamento local da extensão). Nada é enviado a servidor.
+- A coleta só começa quando você clica em "Nova coleta" (no eproc) ou em "Atualizar agora" (no painel).
+  Abrir o eproc ou a página da unidade não inicia nenhuma consulta.
+
+COLETA DETALHADA POR PROCESSO (versão 0.3)
+- Para medir tempo e separar por classe, a extensão pesquisa a "Lista de Processos por
+  Localizador", um localizador por vez (só os que têm processos), 100 processos por página,
+  com as colunas Classe, Data Autuação, Último Evento, Nº Dias Situação e Situação.
+- Sem teto de processos ou de páginas (desde a versão 0.91): cada localizador é lido até o total
+  que a tela informa, com pausa de meio segundo entre as consultas. Numa unidade média leva de
+  1 a 3 minutos; em unidades grandes, mais.
+- Pode ser desligada no painel ("Coleta detalhada por processo").
+
+FLUXO PROCESSUAL
+- Cada localizador é atribuído a uma etapa (fase inicial, citação, audiências, conclusos,
+  sentença/fase final, execução, recursos, suspensos, outros) pelo nome. A atribuição pode
+  ser corrigida no painel, ao abrir a etapa, e fica salva neste navegador.
+- "Tempo" = dias desde o último evento do processo. Não é o tempo exato dentro do localizador.

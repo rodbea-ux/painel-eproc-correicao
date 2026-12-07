@@ -1,0 +1,4004 @@
+[
+{
+"cod": "15185",
+"nome": "Cooperação Judiciária",
+"nivel": 1,
+"caminho": "Magistrado > Cooperação Judiciária"
+},
+{
+"cod": "3",
+"nome": "Decisão",
+"nivel": 1,
+"caminho": "Magistrado > Decisão"
+},
+{
+"cod": "15774",
+"nome": "Relevância da Questão de Direito Federal",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Relevância da Questão de Direito Federal"
+},
+{
+"cod": "15777",
+"nome": "Não Reconhecimento da Relevância da Questão Federal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Relevância da Questão de Direito Federal > Não Reconhecimento da Relevância da Questão Federal"
+},
+{
+"cod": "15775",
+"nome": "Reconhecimento da Relevância da Questão Federal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Relevância da Questão de Direito Federal > Reconhecimento da Relevância da Questão Federal"
+},
+{
+"cod": "15776",
+"nome": "Reconhecimento da Relevância da Questão Federal com Reafirmação de Jurisprudência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Relevância da Questão de Direito Federal > Reconhecimento da Relevância da Questão Federal com Reafirmação de Jurisprudência"
+},
+{
+"cod": "15778",
+"nome": "Retirada do Processo do Regime da Relevância da Questão Federal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Relevância da Questão de Direito Federal > Retirada do Processo do Regime da Relevância da Questão Federal"
+},
+{
+"cod": "15162",
+"nome": "Acolhimento de Embargos de Declaração",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Acolhimento de Embargos de Declaração"
+},
+{
+"cod": "133",
+"nome": "Acolhimento de exceção",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Acolhimento de exceção"
+},
+{
+"cod": "335",
+"nome": "de pré-executividade",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Acolhimento de exceção > de pré-executividade"
+},
+{
+"cod": "940",
+"nome": "Impedimento ou Suspeição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Acolhimento de exceção > Impedimento ou Suspeição"
+},
+{
+"cod": "371",
+"nome": "Incompetência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Acolhimento de exceção > Incompetência"
+},
+{
+"cod": "15163",
+"nome": "Acolhimento em Parte de Embargos de Declaração",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Acolhimento em Parte de Embargos de Declaração"
+},
+{
+"cod": "15366",
+"nome": "Acolhimento em Parte de Exceção de Pré-Executividade",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Acolhimento em Parte de Exceção de Pré-Executividade"
+},
+{
+"cod": "206",
+"nome": "Admissão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Admissão"
+},
+{
+"cod": "15058",
+"nome": "Admissão de Recurso de Embargos à SDC/TST",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Admissão de Recurso de Embargos à SDC/TST"
+},
+{
+"cod": "15057",
+"nome": "Admissão de Recurso de Embargos à SDI/TST",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Admissão de Recurso de Embargos à SDI/TST"
+},
+{
+"cod": "12446",
+"nome": "Afetação tornada sem efeito",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Afetação tornada sem efeito"
+},
+{
+"cod": "12431",
+"nome": "Embargos",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Embargos"
+},
+{
+"cod": "12429",
+"nome": "Embargos de Divergência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Embargos de Divergência"
+},
+{
+"cod": "12096",
+"nome": "Incidente de assunção de competência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Incidente de assunção de competência"
+},
+{
+"cod": "12094",
+"nome": "Incidente de Resolução de demandas repetitivas (art. 981 e 982)",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Incidente de Resolução de demandas repetitivas (art. 981 e 982)"
+},
+{
+"cod": "12454",
+"nome": "Pedido de Uniformização de Interpretação de Lei",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Pedido de Uniformização de Interpretação de Lei"
+},
+{
+"cod": "12428",
+"nome": "Reclamação",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Reclamação"
+},
+{
+"cod": "431",
+"nome": "Recurso de revista",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Recurso de revista"
+},
+{
+"cod": "430",
+"nome": "Recurso especial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Recurso especial"
+},
+{
+"cod": "429",
+"nome": "Recurso extraordinário",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Recurso extraordinário"
+},
+{
+"cod": "12445",
+"nome": "Recurso Ordinário",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Admissão > Recurso Ordinário"
+},
+{
+"cod": "12432",
+"nome": "Afetação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Afetação"
+},
+{
+"cod": "12092",
+"nome": "Afetação ao rito dos recursos repetitivos",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Afetação ao rito dos recursos repetitivos"
+},
+{
+"cod": "14230",
+"nome": "Apreciação de Questão Interlocutória",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Apreciação de Questão Interlocutória"
+},
+{
+"cod": "1008",
+"nome": "Autorização",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Autorização"
+},
+{
+"cod": "15207",
+"nome": "Aproximação de Pretendente à Adoção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Aproximação de Pretendente à Adoção"
+},
+{
+"cod": "15209",
+"nome": "Busca Ativa para Adoção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Busca Ativa para Adoção"
+},
+{
+"cod": "1011",
+"nome": "Inclusão em Regime Disciplinar Diferenciado",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Inclusão em Regime Disciplinar Diferenciado"
+},
+{
+"cod": "12447",
+"nome": "pagamento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > pagamento"
+},
+{
+"cod": "12188",
+"nome": "Recambiamento de Preso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Recambiamento de Preso"
+},
+{
+"cod": "1010",
+"nome": "Saída Temporária",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Saída Temporária"
+},
+{
+"cod": "1009",
+"nome": "Trabalho Externo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Trabalho Externo"
+},
+{
+"cod": "1019",
+"nome": "Transferência da Execução da Pena",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Transferência da Execução da Pena"
+},
+{
+"cod": "1018",
+"nome": "Transferência para outro Estabelecimento Penal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Autorização > Transferência para outro Estabelecimento Penal"
+},
+{
+"cod": "83",
+"nome": "Cancelamento da distribuição",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Cancelamento da distribuição"
+},
+{
+"cod": "817",
+"nome": "Concessão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Concessão"
+},
+{
+"cod": "11415",
+"nome": "Comutação da pena",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Comutação da pena"
+},
+{
+"cod": "12149",
+"nome": "Detração/Remição da Pena",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Detração/Remição da Pena"
+},
+{
+"cod": "990",
+"nome": "Direito de visita",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Direito de visita"
+},
+{
+"cod": "787",
+"nome": "Gratuidade da Justiça",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Gratuidade da Justiça"
+},
+{
+"cod": "11554",
+"nome": "Indulto",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Indulto"
+},
+{
+"cod": "818",
+"nome": "Liberdade provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Liberdade provisória"
+},
+{
+"cod": "339",
+"nome": "Liminar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Liminar"
+},
+{
+"cod": "819",
+"nome": "Livramento Condicional",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Livramento Condicional"
+},
+{
+"cod": "14682",
+"nome": "Medida Cautelar Diversa da Prisão",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Medida Cautelar Diversa da Prisão"
+},
+{
+"cod": "15506",
+"nome": "Medida de Proteção da Lei 13.431/2017",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Medida de Proteção da Lei 13.431/2017"
+},
+{
+"cod": "15501",
+"nome": "Medida de Proteção do Estatuto da Criança e do Adolescente",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Medida de Proteção do Estatuto da Criança e do Adolescente"
+},
+{
+"cod": "15496",
+"nome": "Medida de Proteção do Estatuto do Idoso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Medida de Proteção do Estatuto do Idoso"
+},
+{
+"cod": "11423",
+"nome": "Medida protetiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Medida protetiva"
+},
+{
+"cod": "15491",
+"nome": "Medida Protetiva da Lei Henry Borel",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Medida Protetiva da Lei Henry Borel"
+},
+{
+"cod": "15486",
+"nome": "Medida Protetiva da Lei Maria da Penha",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Medida Protetiva da Lei Maria da Penha"
+},
+{
+"cod": "15538",
+"nome": "Menagem",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Menagem"
+},
+{
+"cod": "15539",
+"nome": "Menagem-Liberdade",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Concessão > Menagem > Menagem-Liberdade"
+},
+{
+"cod": "15540",
+"nome": "Menagem-Prisão",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Concessão > Menagem > Menagem-Prisão"
+},
+{
+"cod": "988",
+"nome": "Permissão de saída",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Permissão de saída"
+},
+{
+"cod": "12148",
+"nome": "Prisão Domiciliar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Prisão Domiciliar"
+},
+{
+"cod": "10963",
+"nome": "Progressão de Medida Sócio-Educativa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Progressão de Medida Sócio-Educativa"
+},
+{
+"cod": "1002",
+"nome": "Progressão de regime",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Progressão de regime"
+},
+{
+"cod": "15580",
+"nome": "Reabilitação Criminal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Reabilitação Criminal"
+},
+{
+"cod": "11395",
+"nome": "Remissão ao Adolescente como Forma de Suspensão do Processo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Remissão ao Adolescente como Forma de Suspensão do Processo"
+},
+{
+"cod": "12183",
+"nome": "Justiça Restaurativa",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Concessão > Remissão ao Adolescente como Forma de Suspensão do Processo > Justiça Restaurativa"
+},
+{
+"cod": "12182",
+"nome": "Liberdade Assistida",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Concessão > Remissão ao Adolescente como Forma de Suspensão do Processo > Liberdade Assistida"
+},
+{
+"cod": "12180",
+"nome": "Prestação de Serviços à Comunidade",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Concessão > Remissão ao Adolescente como Forma de Suspensão do Processo > Prestação de Serviços à Comunidade"
+},
+{
+"cod": "12181",
+"nome": "Reparação do Dano",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Concessão > Remissão ao Adolescente como Forma de Suspensão do Processo > Reparação do Dano"
+},
+{
+"cod": "15078",
+"nome": "Substituição de Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Substituição de Medida Socioeducativa"
+},
+{
+"cod": "12308",
+"nome": "Substituição/Sucessão da Parte",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Substituição/Sucessão da Parte"
+},
+{
+"cod": "1017",
+"nome": "Suspensão Condicional da Pena",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Suspensão Condicional da Pena"
+},
+{
+"cod": "15079",
+"nome": "Suspensão de Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Suspensão de Medida Socioeducativa"
+},
+{
+"cod": "332",
+"nome": "Tutela Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão > Tutela Provisória"
+},
+{
+"cod": "151",
+"nome": "Concessão de efeito suspensivo",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Concessão de efeito suspensivo"
+},
+{
+"cod": "383",
+"nome": "Impugnação ao cumprimento de sentença",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão de efeito suspensivo > Impugnação ao cumprimento de sentença"
+},
+{
+"cod": "381",
+"nome": "Recurso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão de efeito suspensivo > Recurso"
+},
+{
+"cod": "888",
+"nome": "Concessão em parte",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Concessão em parte"
+},
+{
+"cod": "15103",
+"nome": "Gratuidade da Justiça",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Gratuidade da Justiça"
+},
+{
+"cod": "892",
+"nome": "Liminar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Liminar"
+},
+{
+"cod": "15507",
+"nome": "Medida de Proteção da Lei 13.431/2017",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Medida de Proteção da Lei 13.431/2017"
+},
+{
+"cod": "15502",
+"nome": "Medida de Proteção do Estatuto da Criança e do Adolescente",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Medida de Proteção do Estatuto da Criança e do Adolescente"
+},
+{
+"cod": "15497",
+"nome": "Medida de Proteção do Estatuto do Idoso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Medida de Proteção do Estatuto do Idoso"
+},
+{
+"cod": "11424",
+"nome": "Medida protetiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Medida protetiva"
+},
+{
+"cod": "15492",
+"nome": "Medida Protetiva da Lei Henry Borel",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Medida Protetiva da Lei Henry Borel"
+},
+{
+"cod": "15487",
+"nome": "Medida Protetiva da Lei Maria da Penha",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Medida Protetiva da Lei Maria da Penha"
+},
+{
+"cod": "889",
+"nome": "Tutela Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Concessão em parte > Tutela Provisória"
+},
+{
+"cod": "7",
+"nome": "Conversão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Conversão"
+},
+{
+"cod": "12473",
+"nome": "agravo em recurso especial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Conversão > agravo em recurso especial"
+},
+{
+"cod": "266",
+"nome": "Julgamento em Diligência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Conversão > Julgamento em Diligência"
+},
+{
+"cod": "821",
+"nome": "Pena / Medida",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Conversão > Pena / Medida"
+},
+{
+"cod": "12140",
+"nome": "Prisão em Flagrante em Prisão Preventiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Conversão > Prisão em Flagrante em Prisão Preventiva"
+},
+{
+"cod": "12387",
+"nome": "Decisão de Saneamento e Organização",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Decisão de Saneamento e Organização"
+},
+{
+"cod": "12185",
+"nome": "Decisão Interlocutória de Mérito",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Decisão Interlocutória de Mérito"
+},
+{
+"cod": "11",
+"nome": "Declaração",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Declaração"
+},
+{
+"cod": "12150",
+"nome": "Impedimento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Declaração > Impedimento"
+},
+{
+"cod": "269",
+"nome": "Impedimento ou Suspeição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Declaração > Impedimento ou Suspeição"
+},
+{
+"cod": "941",
+"nome": "Incompetência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Declaração > Incompetência"
+},
+{
+"cod": "1003",
+"nome": "Remição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Declaração > Remição"
+},
+{
+"cod": "12151",
+"nome": "Suspeição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Declaração > Suspeição"
+},
+{
+"cod": "117",
+"nome": "Decretação de Internação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Decretação de Internação"
+},
+{
+"cod": "824",
+"nome": "Definitiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Internação > Definitiva"
+},
+{
+"cod": "823",
+"nome": "Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Internação > Provisória"
+},
+{
+"cod": "11393",
+"nome": "Sanção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Internação > Sanção"
+},
+{
+"cod": "113",
+"nome": "Decretação de Prisão Civil",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Civil"
+},
+{
+"cod": "354",
+"nome": "Alimentos",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Civil > Alimentos"
+},
+{
+"cod": "905",
+"nome": "de estrangeiro para deportação, expulsão ou extradição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Civil > de estrangeiro para deportação, expulsão ou extradição"
+},
+{
+"cod": "355",
+"nome": "Depositário infiel",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Civil > Depositário infiel"
+},
+{
+"cod": "108",
+"nome": "Decretação de Prisão Criminal",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Criminal"
+},
+{
+"cod": "15426",
+"nome": "Captura ou Apresentação de Desertor",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Criminal > Captura ou Apresentação de Desertor"
+},
+{
+"cod": "15032",
+"nome": "Manutenção da Prisão Preventiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Criminal > Manutenção da Prisão Preventiva"
+},
+{
+"cod": "353",
+"nome": "Preventiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Criminal > Preventiva"
+},
+{
+"cod": "352",
+"nome": "Temporária",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Decretação de Prisão Criminal > Temporária"
+},
+{
+"cod": "12307",
+"nome": "Decretação de revelia",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Decretação de revelia"
+},
+{
+"cod": "12444",
+"nome": "deferimento",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > deferimento"
+},
+{
+"cod": "15086",
+"nome": "Deferimento em Parte",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Deferimento em Parte"
+},
+{
+"cod": "172",
+"nome": "Deliberação da partilha",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Deliberação da partilha"
+},
+{
+"cod": "12320",
+"nome": "Denegação de prevenção",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Denegação de prevenção"
+},
+{
+"cod": "122",
+"nome": "Desacolhimento de Prisão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Desacolhimento de Prisão"
+},
+{
+"cod": "12147",
+"nome": "Domiciliar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Desacolhimento de Prisão > Domiciliar"
+},
+{
+"cod": "358",
+"nome": "Preventiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Desacolhimento de Prisão > Preventiva"
+},
+{
+"cod": "357",
+"nome": "Temporária",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Desacolhimento de Prisão > Temporária"
+},
+{
+"cod": "15206",
+"nome": "Desacolhimento Institucional/de Família Acolhedora",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Desacolhimento Institucional/de Família Acolhedora"
+},
+{
+"cod": "12093",
+"nome": "Desafetação ao rito dos recursos repetitivos",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Desafetação ao rito dos recursos repetitivos"
+},
+{
+"cod": "12769",
+"nome": "Desclassificação de Delito",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Desclassificação de Delito"
+},
+{
+"cod": "15587",
+"nome": "Descumprimento de Medida Protetiva da Lei Henry Borel",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Descumprimento de Medida Protetiva da Lei Henry Borel"
+},
+{
+"cod": "14681",
+"nome": "Descumprimento de Medida Protetiva da Lei Maria Penha",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Descumprimento de Medida Protetiva da Lei Maria Penha"
+},
+{
+"cod": "15084",
+"nome": "Desinternação de Adolescente",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Desinternação de Adolescente"
+},
+{
+"cod": "1013",
+"nome": "Determinação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Determinação"
+},
+{
+"cod": "12430",
+"nome": "Arquivamento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Arquivamento"
+},
+{
+"cod": "11382",
+"nome": "Bloqueio, Penhora ou Arresto",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Bloqueio, Penhora ou Arresto"
+},
+{
+"cod": "15081",
+"nome": "Busca e Apreensão de Adolescente",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Busca e Apreensão de Adolescente"
+},
+{
+"cod": "12448",
+"nome": "Demonstração de existência de repercussão geral e  manifestação sobre a questão constitucional",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Demonstração de existência de repercussão geral e  manifestação sobre a questão constitucional"
+},
+{
+"cod": "15717",
+"nome": "Derivação para a Justiça Restaurativa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Derivação para a Justiça Restaurativa"
+},
+{
+"cod": "15202",
+"nome": "Determinação de Alteração ou Complementação do Plano Individual de Atendimento (PIA)",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Determinação de Alteração ou Complementação do Plano Individual de Atendimento (PIA)"
+},
+{
+"cod": "1063",
+"nome": "Determinação de arquivamento de procedimentos investigatórios",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Determinação de arquivamento de procedimentos investigatórios"
+},
+{
+"cod": "12648",
+"nome": "Determinação de Diligência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Determinação de Diligência"
+},
+{
+"cod": "12646",
+"nome": "Determinada a Redistribuição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Determinada a Redistribuição"
+},
+{
+"cod": "12422",
+"nome": "Devolução da carta rogatória ao juízo rogante",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Devolução da carta rogatória ao juízo rogante"
+},
+{
+"cod": "12472",
+"nome": "Devolução dos autos à origem",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Devolução dos autos à origem"
+},
+{
+"cod": "12474",
+"nome": "Distribuição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Distribuição"
+},
+{
+"cod": "15085",
+"nome": "Emenda à Inicial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Emenda à Inicial"
+},
+{
+"cod": "12457",
+"nome": "Expedição de precatório/rpv",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Expedição de precatório/rpv"
+},
+{
+"cod": "12040",
+"nome": "Indisponibilidade de bens",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Indisponibilidade de bens"
+},
+{
+"cod": "12421",
+"nome": "Juízo provisório para medidas urgentes",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Juízo provisório para medidas urgentes"
+},
+{
+"cod": "15200",
+"nome": "Manutenção da Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Manutenção da Medida Socioeducativa"
+},
+{
+"cod": "12038",
+"nome": "Quebra de sigilo bancário",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Quebra de sigilo bancário"
+},
+{
+"cod": "12037",
+"nome": "Quebra de sigilo fiscal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Quebra de sigilo fiscal"
+},
+{
+"cod": "12039",
+"nome": "Quebra de sigilo telemático",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Quebra de sigilo telemático"
+},
+{
+"cod": "15080",
+"nome": "Reavaliação de Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Reavaliação de Medida Socioeducativa"
+},
+{
+"cod": "12255",
+"nome": "Redistribuição por prevenção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Redistribuição por prevenção"
+},
+{
+"cod": "10962",
+"nome": "Regressão de Medida Sócio-Educativa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Regressão de Medida Sócio-Educativa"
+},
+{
+"cod": "1014",
+"nome": "Regressão de Regime",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Regressão de Regime"
+},
+{
+"cod": "1015",
+"nome": "Suspensão do Processo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Determinação > Suspensão do Processo"
+},
+{
+"cod": "15626",
+"nome": "Devolução de Autos - Afetação de Tema de Repercussão Geral",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Devolução de Autos - Afetação de Tema de Repercussão Geral"
+},
+{
+"cod": "15627",
+"nome": "Devolução de Autos - Afetação de Tema Repetitivo",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Devolução de Autos - Afetação de Tema Repetitivo"
+},
+{
+"cod": "15625",
+"nome": "Devolução de Autos - Tema Repetitivo IAC do STJ",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Devolução de Autos - Tema Repetitivo IAC do STJ"
+},
+{
+"cod": "15779",
+"nome": "Devolução dos Autos pela Submissão de Tema RQF",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Devolução dos Autos pela Submissão de Tema RQF"
+},
+{
+"cod": "12765",
+"nome": "Envio para Juízo de Retratação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Envio para Juízo de Retratação"
+},
+{
+"cod": "378",
+"nome": "Homologação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Homologação"
+},
+{
+"cod": "377",
+"nome": "Acordo em execução ou em cumprimento de sentença",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Acordo em execução ou em cumprimento de sentença"
+},
+{
+"cod": "12467",
+"nome": "Desistência de pedido",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Desistência de pedido"
+},
+{
+"cod": "944",
+"nome": "Desistência de Recurso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Desistência de Recurso"
+},
+{
+"cod": "15589",
+"nome": "Homologação de Cálculos",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Homologação de Cálculos"
+},
+{
+"cod": "12733",
+"nome": "Homologação do Acordo de Não Persecução Penal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Homologação do Acordo de Não Persecução Penal"
+},
+{
+"cod": "15201",
+"nome": "Homologação do Plano Individual de Atendimento (PIA)",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Homologação do Plano Individual de Atendimento (PIA)"
+},
+{
+"cod": "11011",
+"nome": "Homologada a Remissão",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Homologada a Remissão"
+},
+{
+"cod": "12476",
+"nome": "Medida Protetiva da Lei Maria da Penha Determinada por Autoridade Policial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Medida Protetiva da Lei Maria da Penha Determinada por Autoridade Policial"
+},
+{
+"cod": "175",
+"nome": "Prisão em flagrante",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Homologação > Prisão em flagrante"
+},
+{
+"cod": "15244",
+"nome": "Homologação de Acordo Parcial em Execução ou em Cumprimento de Sentença",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Homologação de Acordo Parcial em Execução ou em Cumprimento de Sentença"
+},
+{
+"cod": "14776",
+"nome": "Homologação em Parte",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Homologação em Parte"
+},
+{
+"cod": "14730",
+"nome": "Homologação Parcial do Flagrante",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Homologação Parcial do Flagrante"
+},
+{
+"cod": "14231",
+"nome": "Impugnação ao Cumprimento de Sentença",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Impugnação ao Cumprimento de Sentença"
+},
+{
+"cod": "14232",
+"nome": "Acolhimento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação ao Cumprimento de Sentença > Acolhimento"
+},
+{
+"cod": "14234",
+"nome": "Acolhimento em Parte",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação ao Cumprimento de Sentença > Acolhimento em Parte"
+},
+{
+"cod": "14233",
+"nome": "Não-Acolhimento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação ao Cumprimento de Sentença > Não-Acolhimento"
+},
+{
+"cod": "14235",
+"nome": "Rejeição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação ao Cumprimento de Sentença > Rejeição"
+},
+{
+"cod": "15061",
+"nome": "Impugnação aos Cálculos de Liquidação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Impugnação aos Cálculos de Liquidação"
+},
+{
+"cod": "15062",
+"nome": "Acolhimento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação aos Cálculos de Liquidação > Acolhimento"
+},
+{
+"cod": "15063",
+"nome": "Acolhimento em Parte",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação aos Cálculos de Liquidação > Acolhimento em Parte"
+},
+{
+"cod": "15064",
+"nome": "Não Acolhimento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação aos Cálculos de Liquidação > Não Acolhimento"
+},
+{
+"cod": "15065",
+"nome": "Não Admissão",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Impugnação aos Cálculos de Liquidação > Não Admissão"
+},
+{
+"cod": "14702",
+"nome": "Incidente ou Cautelar - Procedimento Resolvido",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Incidente ou Cautelar - Procedimento Resolvido"
+},
+{
+"cod": "12455",
+"nome": "Indeferimento",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Indeferimento"
+},
+{
+"cod": "15229",
+"nome": "Indeferimento de Internação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Indeferimento de Internação"
+},
+{
+"cod": "15230",
+"nome": "Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Indeferimento de Internação > Provisória"
+},
+{
+"cod": "15231",
+"nome": "Sanção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Indeferimento de Internação > Sanção"
+},
+{
+"cod": "12067",
+"nome": "Levantamento da Suspensão ou Dessobrestamento",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Levantamento da Suspensão ou Dessobrestamento"
+},
+{
+"cod": "12359",
+"nome": "Liminar Prejudicada",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Liminar Prejudicada"
+},
+{
+"cod": "11792",
+"nome": "Livramento Condicional",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Livramento Condicional"
+},
+{
+"cod": "12647",
+"nome": "Mantida a Distribuição do Processo",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Mantida a Distribuição do Processo"
+},
+{
+"cod": "15232",
+"nome": "Manutenção da Internação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Manutenção da Internação"
+},
+{
+"cod": "15083",
+"nome": "Manutenção de Internação Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Manutenção da Internação > Manutenção de Internação Provisória"
+},
+{
+"cod": "15233",
+"nome": "Sanção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Manutenção da Internação > Sanção"
+},
+{
+"cod": "15205",
+"nome": "Manutenção de Acolhimento Institucional/em Família Acolhedora",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Manutenção de Acolhimento Institucional/em Família Acolhedora"
+},
+{
+"cod": "12768",
+"nome": "Manutenção de Acórdão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Manutenção de Acórdão"
+},
+{
+"cod": "15203",
+"nome": "Manutenção de Sentença/Decisão Anterior - Infância e Juventude",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Manutenção de Sentença/Decisão Anterior - Infância e Juventude"
+},
+{
+"cod": "15164",
+"nome": "Não Acolhimento de Embargos de Declaração",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não Acolhimento de Embargos de Declaração"
+},
+{
+"cod": "15409",
+"nome": "Não Conhecimento de Embargos de Declaração",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não Conhecimento de Embargos de Declaração"
+},
+{
+"cod": "207",
+"nome": "Não-Admissão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não-Admissão"
+},
+{
+"cod": "12427",
+"nome": "Agravo em recurso especial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Agravo em recurso especial"
+},
+{
+"cod": "12097",
+"nome": "Incidente de assunção de competência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Incidente de assunção de competência"
+},
+{
+"cod": "12095",
+"nome": "Incidente de resolução de demandas repetitivas",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Incidente de resolução de demandas repetitivas"
+},
+{
+"cod": "15060",
+"nome": "Não Admissão de Recurso de Embargos à SDC/TST",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Não Admissão de Recurso de Embargos à SDC/TST"
+},
+{
+"cod": "15059",
+"nome": "Não Admissão de Recurso de Embargos à SDI/TST",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Não Admissão de Recurso de Embargos à SDI/TST"
+},
+{
+"cod": "15183",
+"nome": "Pedido de Uniformização de Interpretação de Lei",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Pedido de Uniformização de Interpretação de Lei"
+},
+{
+"cod": "434",
+"nome": "Recurso de Revista",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Recurso de Revista"
+},
+{
+"cod": "433",
+"nome": "Recurso Especial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Recurso Especial"
+},
+{
+"cod": "432",
+"nome": "Recurso Extraordinário",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Recurso Extraordinário"
+},
+{
+"cod": "12456",
+"nome": "Recurso Ordinário",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Admissão > Recurso Ordinário"
+},
+{
+"cod": "968",
+"nome": "Não-Concessão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não-Concessão"
+},
+{
+"cod": "15583",
+"nome": "Comutação",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Comutação"
+},
+{
+"cod": "334",
+"nome": "Gratuidade da Justiça",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Gratuidade da Justiça"
+},
+{
+"cod": "15582",
+"nome": "Indulto",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Indulto"
+},
+{
+"cod": "12146",
+"nome": "Liberdade Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Liberdade Provisória"
+},
+{
+"cod": "792",
+"nome": "Liminar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Liminar"
+},
+{
+"cod": "15508",
+"nome": "Medida de Proteção da Lei 13.431/2017",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Medida de Proteção da Lei 13.431/2017"
+},
+{
+"cod": "15503",
+"nome": "Medida de Proteção do Estatuto da Criança e do Adolescente",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Medida de Proteção do Estatuto da Criança e do Adolescente"
+},
+{
+"cod": "15498",
+"nome": "Medida de Proteção do Estatuto do Idoso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Medida de Proteção do Estatuto do Idoso"
+},
+{
+"cod": "11425",
+"nome": "Medida protetiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Medida protetiva"
+},
+{
+"cod": "15493",
+"nome": "Medida Protetiva da Lei Henry Borel",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Medida Protetiva da Lei Henry Borel"
+},
+{
+"cod": "15488",
+"nome": "Medida Protetiva da Lei Maria da Penha",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Medida Protetiva da Lei Maria da Penha"
+},
+{
+"cod": "15541",
+"nome": "Menagem",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Menagem"
+},
+{
+"cod": "15579",
+"nome": "Reabilitação Criminal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Reabilitação Criminal"
+},
+{
+"cod": "785",
+"nome": "Tutela Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Concessão > Tutela Provisória"
+},
+{
+"cod": "12477",
+"nome": "Não-Homologação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não-Homologação"
+},
+{
+"cod": "12478",
+"nome": "Medida protetiva determinada por autoridade policia",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Homologação > Medida protetiva determinada por autoridade policia"
+},
+{
+"cod": "15424",
+"nome": "Não Homologação de ANPP",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Homologação > Não Homologação de ANPP"
+},
+{
+"cod": "146",
+"nome": "Não-Homologação de prisão em flagrante",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não-Homologação de prisão em flagrante"
+},
+{
+"cod": "12208",
+"nome": "Não-Ratificação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não-Ratificação"
+},
+{
+"cod": "12209",
+"nome": "Liminar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Ratificação > Liminar"
+},
+{
+"cod": "163",
+"nome": "Não-Recebimento",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Não-Recebimento"
+},
+{
+"cod": "799",
+"nome": "Aditamento do libelo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Recebimento > Aditamento do libelo"
+},
+{
+"cod": "803",
+"nome": "Libelo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Recebimento > Libelo"
+},
+{
+"cod": "804",
+"nome": "Recurso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Não-Recebimento > Recurso"
+},
+{
+"cod": "15693",
+"nome": "Negação de Seguimento a Recurso de Revista por Uniformização de Tese em Recurso Repetitivo",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Negação de Seguimento a Recurso de Revista por Uniformização de Tese em Recurso Repetitivo"
+},
+{
+"cod": "15622",
+"nome": "Negação de Seguimento ao Recurso Especial (Tema Repetitivo)",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Negação de Seguimento ao Recurso Especial (Tema Repetitivo)"
+},
+{
+"cod": "15621",
+"nome": "Negação de Seguimento ao Recurso Extraordinário (Tema RG)",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Negação de Seguimento ao Recurso Extraordinário (Tema RG)"
+},
+{
+"cod": "15781",
+"nome": "Negação de Seguimento Recurso Especial (Tema RQF)",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Negação de Seguimento Recurso Especial (Tema RQF)"
+},
+{
+"cod": "12300",
+"nome": "Nomeação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Nomeação"
+},
+{
+"cod": "12301",
+"nome": "Advogado Voluntário",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Nomeação > Advogado Voluntário"
+},
+{
+"cod": "12302",
+"nome": "Curador",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Nomeação > Curador"
+},
+{
+"cod": "12303",
+"nome": "Defensor Dativo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Nomeação > Defensor Dativo"
+},
+{
+"cod": "12304",
+"nome": "Intérprete/Tradutor",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Nomeação > Intérprete/Tradutor"
+},
+{
+"cod": "12305",
+"nome": "Outros auxiliares de justiça",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Nomeação > Outros auxiliares de justiça"
+},
+{
+"cod": "12306",
+"nome": "Perito",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Nomeação > Perito"
+},
+{
+"cod": "63",
+"nome": "Ordenação de entrega de autos",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Ordenação de entrega de autos"
+},
+{
+"cod": "12163",
+"nome": "Outras Decisões",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Outras Decisões"
+},
+{
+"cod": "12164",
+"nome": "Outras Decisões",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Outras Decisões"
+},
+{
+"cod": "15223",
+"nome": "Prejudicado o Pedido",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prejudicado o Pedido"
+},
+{
+"cod": "12299",
+"nome": "Prorrogação de cumprimento de pena/medida de segurança",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogação de cumprimento de pena/medida de segurança"
+},
+{
+"cod": "15510",
+"nome": "Prorrogação de Medida de Proteção da Lei 13.431/2017",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogação de Medida de Proteção da Lei 13.431/2017"
+},
+{
+"cod": "15505",
+"nome": "Prorrogação de Medida de Proteção do Estatuto da Criança e do Adolescente",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogação de Medida de Proteção do Estatuto da Criança e do Adolescente"
+},
+{
+"cod": "15500",
+"nome": "Prorrogação de Medida de Proteção do Estatuto do Idoso",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogação de Medida de Proteção do Estatuto do Idoso"
+},
+{
+"cod": "14733",
+"nome": "Prorrogação de Medida Protetiva",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogação de Medida Protetiva"
+},
+{
+"cod": "15495",
+"nome": "Prorrogação de Medida Protetiva da Lei Henry Borel",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogação de Medida Protetiva da Lei Henry Borel"
+},
+{
+"cod": "15490",
+"nome": "Prorrogação de Medida Protetiva da Lei Maria da Penha",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogação de Medida Protetiva da Lei Maria da Penha"
+},
+{
+"cod": "12332",
+"nome": "Prorrogado prazo de conclusão",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Prorrogado prazo de conclusão"
+},
+{
+"cod": "12206",
+"nome": "Ratificação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Ratificação"
+},
+{
+"cod": "12213",
+"nome": "Decisão Monocrática",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Ratificação > Decisão Monocrática"
+},
+{
+"cod": "12207",
+"nome": "Liminar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Ratificação > Liminar"
+},
+{
+"cod": "12210",
+"nome": "Ratificação em Parte",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Ratificação em Parte"
+},
+{
+"cod": "12211",
+"nome": "Liminar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Ratificação em Parte > Liminar"
+},
+{
+"cod": "160",
+"nome": "Recebimento",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Recebimento"
+},
+{
+"cod": "388",
+"nome": "Aditamento da denúncia",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Aditamento da denúncia"
+},
+{
+"cod": "389",
+"nome": "Aditamento da queixa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Aditamento da queixa"
+},
+{
+"cod": "390",
+"nome": "Aditamento do libelo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Aditamento do libelo"
+},
+{
+"cod": "391",
+"nome": "Denúncia",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Denúncia"
+},
+{
+"cod": "12261",
+"nome": "Emenda a inicial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Emenda a inicial"
+},
+{
+"cod": "12262",
+"nome": "Emenda a inicial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Emenda a inicial"
+},
+{
+"cod": "392",
+"nome": "Libelo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Libelo"
+},
+{
+"cod": "393",
+"nome": "Queixa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Queixa"
+},
+{
+"cod": "1060",
+"nome": "Recurso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Recurso"
+},
+{
+"cod": "394",
+"nome": "Com efeito suspensivo",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Recebimento > Recurso > Com efeito suspensivo"
+},
+{
+"cod": "1059",
+"nome": "Sem efeito suspensivo",
+"nivel": 4,
+"caminho": "Magistrado > Decisão > Recebimento > Recurso > Sem efeito suspensivo"
+},
+{
+"cod": "12035",
+"nome": "Representação por ato infracional",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Recebimento > Representação por ato infracional"
+},
+{
+"cod": "12318",
+"nome": "Reconhecimento de prevenção",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Reconhecimento de prevenção"
+},
+{
+"cod": "190",
+"nome": "Reforma de decisão anterior",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Reforma de decisão anterior"
+},
+{
+"cod": "138",
+"nome": "Rejeição",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Rejeição"
+},
+{
+"cod": "399",
+"nome": "Aditamento da denúncia",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Aditamento da denúncia"
+},
+{
+"cod": "400",
+"nome": "Aditamento da queixa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Aditamento da queixa"
+},
+{
+"cod": "402",
+"nome": "Denúncia",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Denúncia"
+},
+{
+"cod": "373",
+"nome": "Exceção de Impedimento ou Suspeição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Exceção de Impedimento ou Suspeição"
+},
+{
+"cod": "374",
+"nome": "Exceção de incompetência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Exceção de incompetência"
+},
+{
+"cod": "788",
+"nome": "Exceção de pré-executividade",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Exceção de pré-executividade"
+},
+{
+"cod": "404",
+"nome": "Queixa",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Queixa"
+},
+{
+"cod": "12036",
+"nome": "Representação por ato infracional",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Rejeição > Representação por ato infracional"
+},
+{
+"cod": "12141",
+"nome": "Relaxamento do Flagrante",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Relaxamento do Flagrante"
+},
+{
+"cod": "56",
+"nome": "Requisição de informações",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Requisição de informações"
+},
+{
+"cod": "157",
+"nome": "Revogação",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Revogação"
+},
+{
+"cod": "15208",
+"nome": "Aproximação de Pretendente à Adoção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Aproximação de Pretendente à Adoção"
+},
+{
+"cod": "15210",
+"nome": "Busca Ativa para Adoção",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Busca Ativa para Adoção"
+},
+{
+"cod": "945",
+"nome": "Decisão anterior",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Decisão anterior"
+},
+{
+"cod": "12145",
+"nome": "Detração/Remição",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Detração/Remição"
+},
+{
+"cod": "349",
+"nome": "Gratuidade de Justiça",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Gratuidade de Justiça"
+},
+{
+"cod": "348",
+"nome": "Liminar",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Liminar"
+},
+{
+"cod": "1004",
+"nome": "Livramento Condicional",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Livramento Condicional"
+},
+{
+"cod": "14683",
+"nome": "Medida Cautelar Diversa da Prisão",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida Cautelar Diversa da Prisão"
+},
+{
+"cod": "15509",
+"nome": "Medida de Proteção da Lei 13.431/2017",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida de Proteção da Lei 13.431/2017"
+},
+{
+"cod": "15504",
+"nome": "Medida de Proteção do Estatuto da Criança e do Adolescente",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida de Proteção do Estatuto da Criança e do Adolescente"
+},
+{
+"cod": "15499",
+"nome": "Medida de Proteção do Estatuto do Idoso",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida de Proteção do Estatuto do Idoso"
+},
+{
+"cod": "11426",
+"nome": "Medida protetiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida protetiva"
+},
+{
+"cod": "15494",
+"nome": "Medida Protetiva da Lei Henry Borel",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida Protetiva da Lei Henry Borel"
+},
+{
+"cod": "15489",
+"nome": "Medida Protetiva da Lei Maria da Penha",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida Protetiva da Lei Maria da Penha"
+},
+{
+"cod": "12479",
+"nome": "Medida Protetiva da Lei Maria da Penha Determinada por Autoridade Policial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Medida Protetiva da Lei Maria da Penha Determinada por Autoridade Policial"
+},
+{
+"cod": "15542",
+"nome": "Menagem",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Menagem"
+},
+{
+"cod": "128",
+"nome": "Prisão",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Prisão"
+},
+{
+"cod": "15581",
+"nome": "Reabilitação Criminal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Reabilitação Criminal"
+},
+{
+"cod": "12737",
+"nome": "Revogação da Suspensão Condicional do Processo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Revogação da Suspensão Condicional do Processo"
+},
+{
+"cod": "11002",
+"nome": "Revogação da Suspensão do Processo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Revogação da Suspensão do Processo"
+},
+{
+"cod": "15025",
+"nome": "Revogação da Transação Penal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Revogação da Transação Penal"
+},
+{
+"cod": "12734",
+"nome": "Revogação do Acordo de Não Persecução Penal",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Revogação do Acordo de Não Persecução Penal"
+},
+{
+"cod": "1016",
+"nome": "Suspensão Condicional da Pena",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Suspensão Condicional da Pena"
+},
+{
+"cod": "347",
+"nome": "Tutela Provisória",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Revogação > Tutela Provisória"
+},
+{
+"cod": "15082",
+"nome": "Revogação de Internação de Adolescente",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Revogação de Internação de Adolescente"
+},
+{
+"cod": "961",
+"nome": "Suscitação de Conflito de Competência",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Suscitação de Conflito de Competência"
+},
+{
+"cod": "25",
+"nome": "Suspensão ou Sobrestamento",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento"
+},
+{
+"cod": "272",
+"nome": "A depender do julgamento de outra causa, de outro juízo ou declaração incidente",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > A depender do julgamento de outra causa, de outro juízo ou declaração incidente"
+},
+{
+"cod": "15413",
+"nome": "Ação Coletiva",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Ação Coletiva"
+},
+{
+"cod": "15425",
+"nome": "Aguardando Apresentação ou Captura de Desertor",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Aguardando Apresentação ou Captura de Desertor"
+},
+{
+"cod": "960",
+"nome": "Conflito de Competência",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Conflito de Competência"
+},
+{
+"cod": "270",
+"nome": "Convenção das Partes",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Convenção das Partes"
+},
+{
+"cod": "277",
+"nome": "Convenção das Partes para Satisfação Voluntária da Obrigação em Execução ou Cumprimento de Sentença",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Convenção das Partes para Satisfação Voluntária da Obrigação em Execução ou Cumprimento de Sentença"
+},
+{
+"cod": "971",
+"nome": "Exceção da Verdade",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Exceção da Verdade"
+},
+{
+"cod": "271",
+"nome": "Exceção de Incompetência, suspeição ou Impedimento",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Exceção de Incompetência, suspeição ou Impedimento"
+},
+{
+"cod": "276",
+"nome": "Execução frustrada",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Execução frustrada"
+},
+{
+"cod": "275",
+"nome": "Força maior",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Força maior"
+},
+{
+"cod": "279",
+"nome": "Incidente de Insanidade Mental",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Incidente de Insanidade Mental"
+},
+{
+"cod": "12098",
+"nome": "Incidente de Resolução de Demandas Repetitivas",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Incidente de Resolução de Demandas Repetitivas"
+},
+{
+"cod": "15415",
+"nome": "Incidente de Resolução de Demandas Repetitivas do TST",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Incidente de Resolução de Demandas Repetitivas do TST"
+},
+{
+"cod": "268",
+"nome": "Morte ou perda da capacidade",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Morte ou perda da capacidade"
+},
+{
+"cod": "15204",
+"nome": "Não Localização do Adolescente",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Não Localização do Adolescente"
+},
+{
+"cod": "14971",
+"nome": "Por Ação de Controle Concentrado de Constitucionalidade",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Ação de Controle Concentrado de Constitucionalidade"
+},
+{
+"cod": "14970",
+"nome": "Por Controvérsia",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Controvérsia"
+},
+{
+"cod": "12100",
+"nome": "Por decisão do Presidente do STF  - SIRDR",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por decisão do Presidente do STF  - SIRDR"
+},
+{
+"cod": "12099",
+"nome": "Por decisão do Presidente do STJ - SIRDR",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por decisão do Presidente do STJ - SIRDR"
+},
+{
+"cod": "14972",
+"nome": "Por Decisão do Presidente do TST - SIRDR",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Decisão do Presidente do TST - SIRDR"
+},
+{
+"cod": "898",
+"nome": "Por decisão judicial",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por decisão judicial"
+},
+{
+"cod": "15247",
+"nome": "Por Expedição de Precatório",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Expedição de Precatório"
+},
+{
+"cod": "15248",
+"nome": "Por Expedição de RPV",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Expedição de RPV"
+},
+{
+"cod": "14969",
+"nome": "Por Grupo de Representativos",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Grupo de Representativos"
+},
+{
+"cod": "14968",
+"nome": "Por Incidente de Assunção de Competência - IAC",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Incidente de Assunção de Competência - IAC"
+},
+{
+"cod": "947",
+"nome": "Por pendência de AIREsp",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por pendência de AIREsp"
+},
+{
+"cod": "14973",
+"nome": "Por Recurso de Revista Repetitivo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Recurso de Revista Repetitivo"
+},
+{
+"cod": "15780",
+"nome": "Por Recurso Especial com Relevância da Questão Federal Reconhecida",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Por Recurso Especial com Relevância da Questão Federal Reconhecida"
+},
+{
+"cod": "12259",
+"nome": "Prescrição intercorrente (art. 921, § 4º, CPC)",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Prescrição intercorrente (art. 921, § 4º, CPC)"
+},
+{
+"cod": "278",
+"nome": "Recebimento de Embargos à Execução",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Recebimento de Embargos à Execução"
+},
+{
+"cod": "11975",
+"nome": "Recurso Especial repetitivo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Recurso Especial repetitivo"
+},
+{
+"cod": "265",
+"nome": "Recurso Extraordinário com repercussão geral",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Recurso Extraordinário com repercussão geral"
+},
+{
+"cod": "15067",
+"nome": "REsp Sobrestado por Possível Prejudicialidade de RE",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > REsp Sobrestado por Possível Prejudicialidade de RE"
+},
+{
+"cod": "263",
+"nome": "Réu revel citado por edital",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Réu revel citado por edital"
+},
+{
+"cod": "264",
+"nome": "Suspensão Condicional do Processo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Suspensão ou Sobrestamento > Suspensão Condicional do Processo"
+},
+{
+"cod": "12425",
+"nome": "Unificação de Medidas Socioeducativas",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Unificação de Medidas Socioeducativas"
+},
+{
+"cod": "15235",
+"nome": "Com Reinício de Prazo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Unificação de Medidas Socioeducativas > Com Reinício de Prazo"
+},
+{
+"cod": "15234",
+"nome": "Sem Reinício de Prazo",
+"nivel": 3,
+"caminho": "Magistrado > Decisão > Unificação de Medidas Socioeducativas > Sem Reinício de Prazo"
+},
+{
+"cod": "12736",
+"nome": "Unificação de Processos de Execução",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Unificação de Processos de Execução"
+},
+{
+"cod": "12144",
+"nome": "Unificação e Soma de Penas",
+"nivel": 2,
+"caminho": "Magistrado > Decisão > Unificação e Soma de Penas"
+},
+{
+"cod": "11009",
+"nome": "Despacho",
+"nivel": 1,
+"caminho": "Magistrado > Despacho"
+},
+{
+"cod": "11023",
+"nome": "Concessão",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Concessão"
+},
+{
+"cod": "11021",
+"nome": "Conversão",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Conversão"
+},
+{
+"cod": "11022",
+"nome": "Julgamento em Diligência",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Conversão > Julgamento em Diligência"
+},
+{
+"cod": "15216",
+"nome": "Determinação de Citação",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Determinação de Citação"
+},
+{
+"cod": "15561",
+"nome": "Envio para Juízo de Retratação",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Envio para Juízo de Retratação"
+},
+{
+"cod": "15563",
+"nome": "Para Análise de  Divergência de Entendimento com o STJ",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Envio para Juízo de Retratação > Para Análise de  Divergência de Entendimento com o STJ"
+},
+{
+"cod": "15565",
+"nome": "Para Análise de Divergência de Entendimento com a TNU",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Envio para Juízo de Retratação > Para Análise de Divergência de Entendimento com a TNU"
+},
+{
+"cod": "15562",
+"nome": "Para Análise de Divergência de Entendimento com o STF",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Envio para Juízo de Retratação > Para Análise de Divergência de Entendimento com o STF"
+},
+{
+"cod": "15564",
+"nome": "Para Análise de Divergência de Entendimento com o TST",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Envio para Juízo de Retratação > Para Análise de Divergência de Entendimento com o TST"
+},
+{
+"cod": "12548",
+"nome": "Expedição de alvará de levantamento",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Expedição de alvará de levantamento"
+},
+{
+"cod": "15225",
+"nome": "Indicação de Recurso como Representativo de Controvérsia",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Indicação de Recurso como Representativo de Controvérsia"
+},
+{
+"cod": "12068",
+"nome": "Levantamento da Suspensão ou Dessobrestamento",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Levantamento da Suspensão ou Dessobrestamento"
+},
+{
+"cod": "11010",
+"nome": "Mero expediente",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Mero expediente"
+},
+{
+"cod": "11019",
+"nome": "Ordenação de entrega de autos",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Ordenação de entrega de autos"
+},
+{
+"cod": "12310",
+"nome": "Pauta",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Pauta"
+},
+{
+"cod": "12311",
+"nome": "Pedido de inclusão",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Pauta > Pedido de inclusão"
+},
+{
+"cod": "12313",
+"nome": "Pedido de Inclusão em Pauta de Sessão Virtual",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Pauta > Pedido de Inclusão em Pauta de Sessão Virtual"
+},
+{
+"cod": "12314",
+"nome": "Pedido de Retirada de Pauta de Sessão Virtual",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Pauta > Pedido de Retirada de Pauta de Sessão Virtual"
+},
+{
+"cod": "12312",
+"nome": "Retirar pedido de inclusão",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Pauta > Retirar pedido de inclusão"
+},
+{
+"cod": "15227",
+"nome": "Reconsideração de Recurso como Representativo de Controvérsia",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Reconsideração de Recurso como Representativo de Controvérsia"
+},
+{
+"cod": "15226",
+"nome": "Rejeição de Recurso Como Representativo de Controvérsia",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Rejeição de Recurso Como Representativo de Controvérsia"
+},
+{
+"cod": "11020",
+"nome": "Requisição de Informações",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Requisição de Informações"
+},
+{
+"cod": "11025",
+"nome": "Suspensão ou Sobrestamento",
+"nivel": 2,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento"
+},
+{
+"cod": "11012",
+"nome": "Conflito de Competência",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Conflito de Competência"
+},
+{
+"cod": "11013",
+"nome": "Convenção das Partes",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Convenção das Partes"
+},
+{
+"cod": "11014",
+"nome": "Convenção das Partes para Cumprimento Voluntário da obrigação",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Convenção das Partes para Cumprimento Voluntário da obrigação"
+},
+{
+"cod": "11016",
+"nome": "Exceção da Verdade",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Exceção da Verdade"
+},
+{
+"cod": "11015",
+"nome": "Exceção de Incompetência, suspeição ou Impedimento",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Exceção de Incompetência, suspeição ou Impedimento"
+},
+{
+"cod": "15238",
+"nome": "Homologação de Acordo ou Transação",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Homologação de Acordo ou Transação"
+},
+{
+"cod": "11017",
+"nome": "Incidente de Insanidade Mental",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Incidente de Insanidade Mental"
+},
+{
+"cod": "15009",
+"nome": "Por Impedimento ou Suspeição",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Por Impedimento ou Suspeição"
+},
+{
+"cod": "11018",
+"nome": "Recebimento de Embargos à Execução",
+"nivel": 3,
+"caminho": "Magistrado > Despacho > Suspensão ou Sobrestamento > Recebimento de Embargos à Execução"
+},
+{
+"cod": "193",
+"nome": "Julgamento",
+"nivel": 1,
+"caminho": "Magistrado > Julgamento"
+},
+{
+"cod": "385",
+"nome": "Com Resolução do Mérito",
+"nivel": 2,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito"
+},
+{
+"cod": "11877",
+"nome": "Absolvição sumária - crimes dolosos contra a vida",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Absolvição sumária - crimes dolosos contra a vida"
+},
+{
+"cod": "11876",
+"nome": "Absolvição Sumária do art. 397-CPP",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Absolvição Sumária do art. 397-CPP"
+},
+{
+"cod": "14937",
+"nome": "Acolhimento da Justificativa do Mesário Faltoso ou Dispensa de Multa",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Acolhimento da Justificativa do Mesário Faltoso ou Dispensa de Multa"
+},
+{
+"cod": "198",
+"nome": "Acolhimento de Embargos de Declaração",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Acolhimento de Embargos de Declaração"
+},
+{
+"cod": "15028",
+"nome": "Acolhimento de Pedido de Inclusão em Lista Especial",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Acolhimento de Pedido de Inclusão em Lista Especial"
+},
+{
+"cod": "871",
+"nome": "Acolhimento em parte de Embargos de Declaração",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Acolhimento em parte de Embargos de Declaração"
+},
+{
+"cod": "15030",
+"nome": "Cancelamento de Filiação Partidária",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Cancelamento de Filiação Partidária"
+},
+{
+"cod": "15026",
+"nome": "Cancelamento de Inscrição Eleitoral",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Cancelamento de Inscrição Eleitoral"
+},
+{
+"cod": "12615",
+"nome": "Composição Civil",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Composição Civil"
+},
+{
+"cod": "210",
+"nome": "Concessão",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão"
+},
+{
+"cod": "12032",
+"nome": "Exequatur",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Exequatur"
+},
+{
+"cod": "443",
+"nome": "Habeas corpus",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Habeas corpus"
+},
+{
+"cod": "12475",
+"nome": "Habeas Corpus de ofício",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Habeas Corpus de ofício"
+},
+{
+"cod": "444",
+"nome": "Habeas data",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Habeas data"
+},
+{
+"cod": "445",
+"nome": "Mandado de injunção",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Mandado de injunção"
+},
+{
+"cod": "12041",
+"nome": "Recuperação judicial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Recuperação judicial"
+},
+{
+"cod": "10965",
+"nome": "Remissão a Adolescente Infrator",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Remissão a Adolescente Infrator"
+},
+{
+"cod": "442",
+"nome": "Segurança",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão > Segurança"
+},
+{
+"cod": "214",
+"nome": "Concessão em Parte",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão em Parte"
+},
+{
+"cod": "14680",
+"nome": "Exequatur",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão em Parte > Exequatur"
+},
+{
+"cod": "451",
+"nome": "Habeas corpus",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão em Parte > Habeas corpus"
+},
+{
+"cod": "452",
+"nome": "Habeas data",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão em Parte > Habeas data"
+},
+{
+"cod": "453",
+"nome": "Mandado de injunção",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão em Parte > Mandado de injunção"
+},
+{
+"cod": "450",
+"nome": "Segurança",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Concessão em Parte > Segurança"
+},
+{
+"cod": "242",
+"nome": "Conhecimento em Parte e Não-Provimento ou Denegação",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conhecimento em Parte e Não-Provimento ou Denegação"
+},
+{
+"cod": "241",
+"nome": "Conhecimento em Parte e Provimento em Parte ou Concessão em Parte",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conhecimento em Parte e Provimento em Parte ou Concessão em Parte"
+},
+{
+"cod": "240",
+"nome": "Conhecimento em Parte e Provimento ou Concessão",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conhecimento em Parte e Provimento ou Concessão"
+},
+{
+"cod": "12433",
+"nome": "Conjunto Agravo e Recurso Especial",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial"
+},
+{
+"cod": "12443",
+"nome": "conhecimento em parte para dar provimento ao recurso especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > conhecimento em parte para dar provimento ao recurso especial"
+},
+{
+"cod": "12442",
+"nome": "conhecimento para conhecer em parte o recurso especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > conhecimento para conhecer em parte o recurso especial"
+},
+{
+"cod": "12439",
+"nome": "conhecimento para conhecer em parte o recurso especial e dar provimento",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > conhecimento para conhecer em parte o recurso especial e dar provimento"
+},
+{
+"cod": "12440",
+"nome": "conhecimento para conhecer em parte o recurso especial e negar provimento",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > conhecimento para conhecer em parte o recurso especial e negar provimento"
+},
+{
+"cod": "12441",
+"nome": "Conhecimento para conhecer o recurso especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > Conhecimento para conhecer o recurso especial"
+},
+{
+"cod": "12438",
+"nome": "conhecimento para dar parcial provimento ao recurso especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > conhecimento para dar parcial provimento ao recurso especial"
+},
+{
+"cod": "12434",
+"nome": "Conhecimento para dar provimento ao Recurso Especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > Conhecimento para dar provimento ao Recurso Especial"
+},
+{
+"cod": "12437",
+"nome": "Conhecimento para determinar sua autuação como Recurso Especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > Conhecimento para determinar sua autuação como Recurso Especial"
+},
+{
+"cod": "12436",
+"nome": "Conhecimento para não conhecer do Recurso Especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > Conhecimento para não conhecer do Recurso Especial"
+},
+{
+"cod": "12435",
+"nome": "Conhecimento para negar provimento ao recurso especial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Conjunto Agravo e Recurso Especial > Conhecimento para negar provimento ao recurso especial"
+},
+{
+"cod": "12326",
+"nome": "Consulta",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Consulta"
+},
+{
+"cod": "12327",
+"nome": "Respondida",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Consulta > Respondida"
+},
+{
+"cod": "12328",
+"nome": "Respondida em parte",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Consulta > Respondida em parte"
+},
+{
+"cod": "12652",
+"nome": "Contas Aprovadas",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Contas Aprovadas"
+},
+{
+"cod": "12654",
+"nome": "Contas Aprovadas com Ressalvas",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Contas Aprovadas com Ressalvas"
+},
+{
+"cod": "12653",
+"nome": "Contas Desaprovadas",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Contas Desaprovadas"
+},
+{
+"cod": "12651",
+"nome": "Contas Não Prestação",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Contas Não Prestação"
+},
+{
+"cod": "14219",
+"nome": "Contas Regularizadas",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Contas Regularizadas"
+},
+{
+"cod": "11796",
+"nome": "Declaração de competência em conflito",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Declaração de competência em conflito"
+},
+{
+"cod": "900",
+"nome": "Declaração de competência em conflito",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Declaração de competência em conflito"
+},
+{
+"cod": "202",
+"nome": "Decretação de falência",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Decretação de falência"
+},
+{
+"cod": "12257",
+"nome": "Definição de tese jurídica em incidentes repetitivos",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Definição de tese jurídica em incidentes repetitivos"
+},
+{
+"cod": "212",
+"nome": "Denegação",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Denegação"
+},
+{
+"cod": "447",
+"nome": "Habeas corpus",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Denegação > Habeas corpus"
+},
+{
+"cod": "448",
+"nome": "Habeas data",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Denegação > Habeas data"
+},
+{
+"cod": "449",
+"nome": "Mandado de injunção",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Denegação > Mandado de injunção"
+},
+{
+"cod": "446",
+"nome": "Segurança",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Denegação > Segurança"
+},
+{
+"cod": "12258",
+"nome": "Emissão de juízo de retratação pelo Órgão Julgador",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Emissão de juízo de retratação pelo Órgão Julgador"
+},
+{
+"cod": "12034",
+"nome": "Exequatur",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Exequatur"
+},
+{
+"cod": "196",
+"nome": "Extinção da execução ou do cumprimento da sentença",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da execução ou do cumprimento da sentença"
+},
+{
+"cod": "973",
+"nome": "Extinção da Punibilidade ou da Pena",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena"
+},
+{
+"cod": "1043",
+"nome": "Anistia, graça ou indulto",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Anistia, graça ou indulto"
+},
+{
+"cod": "12616",
+"nome": "Composição Civil dos Danos",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Composição Civil dos Danos"
+},
+{
+"cod": "1050",
+"nome": "Cumprimento da Pena",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Cumprimento da Pena"
+},
+{
+"cod": "11411",
+"nome": "Cumprimento da suspensão condicional do processo",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Cumprimento da suspensão condicional do processo"
+},
+{
+"cod": "12735",
+"nome": "Cumprimento de ANPP",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Cumprimento de ANPP"
+},
+{
+"cod": "12028",
+"nome": "Cumprimento de transação penal",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Cumprimento de transação penal"
+},
+{
+"cod": "11879",
+"nome": "Decadência ou perempção",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Decadência ou perempção"
+},
+{
+"cod": "15322",
+"nome": "Extinção da Pena - Cumprimento de Sursis",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Extinção da Pena - Cumprimento de Sursis"
+},
+{
+"cod": "1042",
+"nome": "Morte do agente",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Morte do agente"
+},
+{
+"cod": "1049",
+"nome": "Pagamento integral do débito",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Pagamento integral do débito"
+},
+{
+"cod": "1048",
+"nome": "Perdão judicial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Perdão judicial"
+},
+{
+"cod": "11878",
+"nome": "Prescrição",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Prescrição"
+},
+{
+"cod": "1045",
+"nome": "Prescrição, decadência ou perempção",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Prescrição, decadência ou perempção"
+},
+{
+"cod": "1046",
+"nome": "Renúncia do queixoso ou perdão aceito",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Renúncia do queixoso ou perdão aceito"
+},
+{
+"cod": "11801",
+"nome": "Reparação do dano",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Reparação do dano"
+},
+{
+"cod": "1047",
+"nome": "Retratação do agente",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Retratação do agente"
+},
+{
+"cod": "1044",
+"nome": "Retroatividade de lei",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção da Punibilidade ou da Pena > Retroatividade de lei"
+},
+{
+"cod": "15252",
+"nome": "Extinção do processo de execução de medida socioeducativa em razão da perda do caráter pedagógico",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção do processo de execução de medida socioeducativa em razão da perda do caráter pedagógico"
+},
+{
+"cod": "10964",
+"nome": "Extinção por Cumprimento de Medida Sócio-Educativa",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Extinção por Cumprimento de Medida Sócio-Educativa"
+},
+{
+"cod": "14099",
+"nome": "Homologação de Acordo em Execução ou em Cumprimento de Sentença",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Homologação de Acordo em Execução ou em Cumprimento de Sentença"
+},
+{
+"cod": "12187",
+"nome": "Homologação de Decisão de Juiz Leigo",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Homologação de Decisão de Juiz Leigo"
+},
+{
+"cod": "466",
+"nome": "Homologação de Transação",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Homologação de Transação"
+},
+{
+"cod": "12738",
+"nome": "Homologação de Transação Penal",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Homologação de Transação Penal"
+},
+{
+"cod": "12649",
+"nome": "Homologação do Pedido",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Homologação do Pedido"
+},
+{
+"cod": "220",
+"nome": "Improcedência",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Improcedência"
+},
+{
+"cod": "11409",
+"nome": "Improcedência do pedido e improcedência do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Improcedência do pedido e improcedência do pedido contraposto"
+},
+{
+"cod": "11407",
+"nome": "Improcedência do pedido e procedência do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Improcedência do pedido e procedência do pedido contraposto"
+},
+{
+"cod": "11408",
+"nome": "Improcedência do pedido e procedência em parte do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Improcedência do pedido e procedência em parte do pedido contraposto"
+},
+{
+"cod": "12450",
+"nome": "impugnação à execução",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > impugnação à execução"
+},
+{
+"cod": "12453",
+"nome": "improcedência",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > impugnação à execução > improcedência"
+},
+{
+"cod": "12451",
+"nome": "Procedência",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > impugnação à execução > Procedência"
+},
+{
+"cod": "12452",
+"nome": "procedência parcial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > impugnação à execução > procedência parcial"
+},
+{
+"cod": "12661",
+"nome": "Impugnação do Registro de Candidatura",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura"
+},
+{
+"cod": "12675",
+"nome": "Não-Procedência da Impugnação (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Não-Procedência da Impugnação (Registro Cancelado)"
+},
+{
+"cod": "12676",
+"nome": "Não-Procedência da Impugnação (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Não-Procedência da Impugnação (Registro Cassado)"
+},
+{
+"cod": "12673",
+"nome": "Não-Procedência da Impugnação (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Não-Procedência da Impugnação (Registro Deferido)"
+},
+{
+"cod": "12674",
+"nome": "Não-Procedência da Impugnação (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Não-Procedência da Impugnação (Registro Indeferido)"
+},
+{
+"cod": "12677",
+"nome": "Procedência da Impugnação (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência da Impugnação (Registro Cancelado)"
+},
+{
+"cod": "12792",
+"nome": "Procedência da Impugnação (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência da Impugnação (Registro Cassado)"
+},
+{
+"cod": "12666",
+"nome": "Procedência da Impugnação (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência da Impugnação (Registro Deferido)"
+},
+{
+"cod": "12667",
+"nome": "Procedência da Impugnação (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência da Impugnação (Registro Indeferido)"
+},
+{
+"cod": "12670",
+"nome": "Procedência em Parte da Impugnação (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência em Parte da Impugnação (Registro Cancelado)"
+},
+{
+"cod": "12672",
+"nome": "Procedência em Parte da Impugnação (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência em Parte da Impugnação (Registro Cassado)"
+},
+{
+"cod": "12668",
+"nome": "Procedência em Parte da Impugnação (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência em Parte da Impugnação (Registro Deferido)"
+},
+{
+"cod": "12669",
+"nome": "Procedência em Parte da Impugnação (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Impugnação do Registro de Candidatura > Procedência em Parte da Impugnação (Registro Indeferido)"
+},
+{
+"cod": "15029",
+"nome": "Indeferimento de Pedido de Inclusão em Lista Especial",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Indeferimento de Pedido de Inclusão em Lista Especial"
+},
+{
+"cod": "15027",
+"nome": "Manutenção da Inscrição Eleitoral",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Manutenção da Inscrição Eleitoral"
+},
+{
+"cod": "12664",
+"nome": "Movimentar Partido",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Movimentar Partido"
+},
+{
+"cod": "12650",
+"nome": "Não Homologado o Pedido",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Não Homologado o Pedido"
+},
+{
+"cod": "200",
+"nome": "Não-Acolhimento de Embargos de Declaração",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Não-Acolhimento de Embargos de Declaração"
+},
+{
+"cod": "208",
+"nome": "Não-Decretação de Falência",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Não-Decretação de Falência"
+},
+{
+"cod": "239",
+"nome": "Não-Provimento",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Não-Provimento"
+},
+{
+"cod": "901",
+"nome": "Negação Monocrática de Provimento",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Negação Monocrática de Provimento"
+},
+{
+"cod": "12321",
+"nome": "Parecer",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Parecer"
+},
+{
+"cod": "12324",
+"nome": "Desfavorável",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Parecer > Desfavorável"
+},
+{
+"cod": "12322",
+"nome": "Favorável",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Parecer > Favorável"
+},
+{
+"cod": "12323",
+"nome": "Favorável em parte",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Parecer > Favorável em parte"
+},
+{
+"cod": "12331",
+"nome": "Pedido conhecido em parte e improcedente",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Pedido conhecido em parte e improcedente"
+},
+{
+"cod": "12329",
+"nome": "Pedido conhecido em parte e procedente",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Pedido conhecido em parte e procedente"
+},
+{
+"cod": "12330",
+"nome": "Pedido conhecido em parte e procedente em parte",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Pedido conhecido em parte e procedente em parte"
+},
+{
+"cod": "219",
+"nome": "Procedência",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência"
+},
+{
+"cod": "12665",
+"nome": "Procedência da Impugnação (Registro Deferido)",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência da Impugnação (Registro Deferido)"
+},
+{
+"cod": "11795",
+"nome": "Procedência do Pedido - Reconhecimento pelo réu",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência do Pedido - Reconhecimento pelo réu"
+},
+{
+"cod": "15211",
+"nome": "Procedência do Pedido com Aplicação de Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência do Pedido com Aplicação de Medida Socioeducativa"
+},
+{
+"cod": "11403",
+"nome": "Procedência do pedido e improcedência do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência do pedido e improcedência do pedido contraposto"
+},
+{
+"cod": "11401",
+"nome": "Procedência do pedido e procedência do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência do pedido e procedência do pedido contraposto"
+},
+{
+"cod": "11402",
+"nome": "Procedência do pedido e procedência em parte do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência do pedido e procedência em parte do pedido contraposto"
+},
+{
+"cod": "15212",
+"nome": "Procedência do Pedido sem Aplicação de Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência do Pedido sem Aplicação de Medida Socioeducativa"
+},
+{
+"cod": "221",
+"nome": "Procedência em Parte",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência em Parte"
+},
+{
+"cod": "15213",
+"nome": "Procedência em Parte do Pedido com Aplicação de Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência em Parte do Pedido com Aplicação de Medida Socioeducativa"
+},
+{
+"cod": "11406",
+"nome": "Procedência em parte do pedido e improcedência do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência em parte do pedido e improcedência do pedido contraposto"
+},
+{
+"cod": "11404",
+"nome": "Procedência em parte do pedido e procedência do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência em parte do pedido e procedência do pedido contraposto"
+},
+{
+"cod": "11405",
+"nome": "Procedência em parte do pedido e procedência em parte do pedido contraposto",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência em parte do pedido e procedência em parte do pedido contraposto"
+},
+{
+"cod": "15214",
+"nome": "Procedência em Parte do Pedido sem Aplicação de Medida Socioeducativa",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Procedência em Parte do Pedido sem Aplicação de Medida Socioeducativa"
+},
+{
+"cod": "471",
+"nome": "Pronúncia de Decadência ou Prescrição",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Pronúncia de Decadência ou Prescrição"
+},
+{
+"cod": "237",
+"nome": "Provimento",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Provimento"
+},
+{
+"cod": "238",
+"nome": "Provimento em Parte",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Provimento em Parte"
+},
+{
+"cod": "972",
+"nome": "Provimento Monocrático",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Provimento Monocrático"
+},
+{
+"cod": "12678",
+"nome": "Registro de Candidatura",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura"
+},
+{
+"cod": "12696",
+"nome": "Acolhimento (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento (Registro Cancelado)"
+},
+{
+"cod": "12697",
+"nome": "Acolhimento (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento (Registro Cassado)"
+},
+{
+"cod": "12694",
+"nome": "Acolhimento (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento (Registro Deferido)"
+},
+{
+"cod": "12695",
+"nome": "Acolhimento (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento (Registro Indeferido)"
+},
+{
+"cod": "12698",
+"nome": "Acolhimento (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento (Registro Sem Julgamento)"
+},
+{
+"cod": "14215",
+"nome": "Acolhimento em Parte (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento em Parte (Registro Cancelado)"
+},
+{
+"cod": "14216",
+"nome": "Acolhimento em Parte (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento em Parte (Registro Cassado)"
+},
+{
+"cod": "14213",
+"nome": "Acolhimento em Parte (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento em Parte (Registro Deferido)"
+},
+{
+"cod": "14214",
+"nome": "Acolhimento em Parte (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento em Parte (Registro Indeferido)"
+},
+{
+"cod": "14217",
+"nome": "Acolhimento em Parte (Registro sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Acolhimento em Parte (Registro sem Julgamento)"
+},
+{
+"cod": "12706",
+"nome": "Anulação de Acórdão (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Cancelado)"
+},
+{
+"cod": "12707",
+"nome": "Anulação de Acórdão (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Cassado)"
+},
+{
+"cod": "12704",
+"nome": "Anulação de Acórdão (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Deferido)"
+},
+{
+"cod": "12705",
+"nome": "Anulação de Acórdão (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Indeferido)"
+},
+{
+"cod": "12708",
+"nome": "Anulação de Acórdão (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Sem Julgamento)"
+},
+{
+"cod": "12663",
+"nome": "Cancelamento do Pedido de Registro de Candidatura",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Cancelamento do Pedido de Registro de Candidatura"
+},
+{
+"cod": "12662",
+"nome": "Cassação do Registro de Candidatura",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Cassação do Registro de Candidatura"
+},
+{
+"cod": "12660",
+"nome": "Deferimento do Pedido de Registro de Candidatura",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Deferimento do Pedido de Registro de Candidatura"
+},
+{
+"cod": "15023",
+"nome": "DRAP Deferido",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > DRAP Deferido"
+},
+{
+"cod": "15024",
+"nome": "DRAP Indeferido",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > DRAP Indeferido"
+},
+{
+"cod": "14211",
+"nome": "Homologação da Renúncia ao Registro de Candidatura",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Homologação da Renúncia ao Registro de Candidatura"
+},
+{
+"cod": "14210",
+"nome": "Indeferimento do Pedido de Registro de Candidatura",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Indeferimento do Pedido de Registro de Candidatura"
+},
+{
+"cod": "12701",
+"nome": "Não-Acolhimento (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Acolhimento (Registro Cancelado)"
+},
+{
+"cod": "12702",
+"nome": "Não-Acolhimento (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Acolhimento (Registro Cassado)"
+},
+{
+"cod": "12699",
+"nome": "Não-Acolhimento (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Acolhimento (Registro Deferido)"
+},
+{
+"cod": "12700",
+"nome": "Não-Acolhimento (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Acolhimento (Registro Indeferido)"
+},
+{
+"cod": "12703",
+"nome": "Não-Acolhimento (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Acolhimento (Registro Sem Julgamento)"
+},
+{
+"cod": "12691",
+"nome": "Não-Provimento (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Provimento (Registro Cancelado)"
+},
+{
+"cod": "12692",
+"nome": "Não-Provimento (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Provimento (Registro Cassado)"
+},
+{
+"cod": "12689",
+"nome": "Não-Provimento (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Provimento (Registro Deferido)"
+},
+{
+"cod": "12690",
+"nome": "Não-Provimento (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Provimento (Registro Indeferido)"
+},
+{
+"cod": "12693",
+"nome": "Não-Provimento (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Não-Provimento (Registro Sem Julgamento)"
+},
+{
+"cod": "12681",
+"nome": "Provimento (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento (Registro Cancelado)"
+},
+{
+"cod": "12682",
+"nome": "Provimento (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento (Registro Cassado)"
+},
+{
+"cod": "12679",
+"nome": "Provimento (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento (Registro Deferido)"
+},
+{
+"cod": "12680",
+"nome": "Provimento (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento (Registro Indeferido)"
+},
+{
+"cod": "12683",
+"nome": "Provimento (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento (Registro Sem Julgamento)"
+},
+{
+"cod": "12686",
+"nome": "Provimento em Parte (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento em Parte (Registro Cancelado)"
+},
+{
+"cod": "12687",
+"nome": "Provimento em Parte (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento em Parte (Registro Cassado)"
+},
+{
+"cod": "12684",
+"nome": "Provimento em Parte (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento em Parte (Registro Deferido)"
+},
+{
+"cod": "12685",
+"nome": "Provimento em Parte (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento em Parte (Registro Indeferido)"
+},
+{
+"cod": "12688",
+"nome": "Provimento em Parte (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Registro de Candidatura > Provimento em Parte (Registro Sem Julgamento)"
+},
+{
+"cod": "15022",
+"nome": "Rejeição de Justificativa do Mesário Faltoso ou Manutenção de Multa",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Rejeição de Justificativa do Mesário Faltoso ou Manutenção de Multa"
+},
+{
+"cod": "455",
+"nome": "Renúncia ao direito pelo autor",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Renúncia ao direito pelo autor"
+},
+{
+"cod": "15165",
+"nome": "Resolução Aprovada",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Resolução Aprovada"
+},
+{
+"cod": "15166",
+"nome": "Resolução Desaprovada",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Resolução Desaprovada"
+},
+{
+"cod": "12252",
+"nome": "Sentença confirmada",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Sentença confirmada"
+},
+{
+"cod": "12253",
+"nome": "Sentença confirmada em parte",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Sentença confirmada em parte"
+},
+{
+"cod": "12254",
+"nome": "Sentença desconstituída",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Sentença desconstituída"
+},
+{
+"cod": "12033",
+"nome": "Sentença Estrangeira",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Sentença Estrangeira"
+},
+{
+"cod": "14778",
+"nome": "Sentença Estrangeira",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Sentença Estrangeira"
+},
+{
+"cod": "14777",
+"nome": "Sentença Estrangeira",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Sentença Estrangeira"
+},
+{
+"cod": "884",
+"nome": "Transação Penal",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Com Resolução do Mérito > Transação Penal"
+},
+{
+"cod": "218",
+"nome": "Sem Resolução de Mérito",
+"nivel": 2,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito"
+},
+{
+"cod": "11373",
+"nome": "Anulação de sentença/acórdão",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Anulação de sentença/acórdão"
+},
+{
+"cod": "228",
+"nome": "Arquivamento",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Arquivamento"
+},
+{
+"cod": "473",
+"nome": "Ausência do Reclamante",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Arquivamento > Ausência do Reclamante"
+},
+{
+"cod": "472",
+"nome": "Sumaríssimo (art. 852-B, § 1º/CLT)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Arquivamento > Sumaríssimo (art. 852-B, § 1º/CLT)"
+},
+{
+"cod": "11396",
+"nome": "Concessão de remissão a adolescente com exclusão do processo",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de remissão a adolescente com exclusão do processo"
+},
+{
+"cod": "15253",
+"nome": "Concessão de Remissão a Adolescente com Extinção do Processo",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de Remissão a Adolescente com Extinção do Processo"
+},
+{
+"cod": "15259",
+"nome": "Advertência",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de Remissão a Adolescente com Extinção do Processo > Advertência"
+},
+{
+"cod": "15254",
+"nome": "Justiça Restaurativa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de Remissão a Adolescente com Extinção do Processo > Justiça Restaurativa"
+},
+{
+"cod": "15256",
+"nome": "Liberdade Assistida",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de Remissão a Adolescente com Extinção do Processo > Liberdade Assistida"
+},
+{
+"cod": "15257",
+"nome": "Prestação de Serviços à Comunidade",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de Remissão a Adolescente com Extinção do Processo > Prestação de Serviços à Comunidade"
+},
+{
+"cod": "15258",
+"nome": "Reparação de Dano",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de Remissão a Adolescente com Extinção do Processo > Reparação de Dano"
+},
+{
+"cod": "15255",
+"nome": "Sem Medida Socioeducativa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Concessão de Remissão a Adolescente com Extinção do Processo > Sem Medida Socioeducativa"
+},
+{
+"cod": "244",
+"nome": "Conversão de Agravo de Instrumento em Agravo Retido",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Conversão de Agravo de Instrumento em Agravo Retido"
+},
+{
+"cod": "853",
+"nome": "Conversão de Agravo de Instrumento em Recurso Especial ou Extraordinário",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Conversão de Agravo de Instrumento em Recurso Especial ou Extraordinário"
+},
+{
+"cod": "456",
+"nome": "Extinção",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção"
+},
+{
+"cod": "458",
+"nome": "Abandono da causa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Abandono da causa"
+},
+{
+"cod": "464",
+"nome": "Ação intransmissível",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Ação intransmissível"
+},
+{
+"cod": "15250",
+"nome": "Aplicação de Pena Privativa de Liberdade ao Adolescente/Socioeducando",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Aplicação de Pena Privativa de Liberdade ao Adolescente/Socioeducando"
+},
+{
+"cod": "15251",
+"nome": "Condição de Doença Grave do Adolescente/Socioeducando",
+"nivel": 5,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Aplicação de Pena Privativa de Liberdade ao Adolescente/Socioeducando > Condição de Doença Grave do Adolescente/Socioeducando"
+},
+{
+"cod": "461",
+"nome": "Ausência das condições da ação",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Ausência das condições da ação"
+},
+{
+"cod": "11381",
+"nome": "Ausência de citação de sucessores do réu falecido",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Ausência de citação de sucessores do réu falecido"
+},
+{
+"cod": "459",
+"nome": "Ausência de pressupostos processuais",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Ausência de pressupostos processuais"
+},
+{
+"cod": "14848",
+"nome": "Ausência de Requerimento Administrativo Prévio",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Ausência de Requerimento Administrativo Prévio"
+},
+{
+"cod": "11376",
+"nome": "Ausência do autor à audiência",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Ausência do autor à audiência"
+},
+{
+"cod": "11380",
+"nome": "Autor falecido e sem habilitação de sucessores",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Autor falecido e sem habilitação de sucessores"
+},
+{
+"cod": "12298",
+"nome": "Cancelamento de Dívida Ativa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Cancelamento de Dívida Ativa"
+},
+{
+"cod": "465",
+"nome": "Confusão entre autor e réu",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Confusão entre autor e réu"
+},
+{
+"cod": "12256",
+"nome": "Continência",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Continência"
+},
+{
+"cod": "462",
+"nome": "Convenção de arbitragem",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Convenção de arbitragem"
+},
+{
+"cod": "463",
+"nome": "Desistência",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Desistência"
+},
+{
+"cod": "11374",
+"nome": "Devedor não encontrado",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Devedor não encontrado"
+},
+{
+"cod": "11377",
+"nome": "Inadmissibilidade do procedimento sumaríssimo",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Inadmissibilidade do procedimento sumaríssimo"
+},
+{
+"cod": "11379",
+"nome": "Incompetência em razão da pessoa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Incompetência em razão da pessoa"
+},
+{
+"cod": "11378",
+"nome": "Incompetência territorial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Incompetência territorial"
+},
+{
+"cod": "454",
+"nome": "Indeferimento da petição inicial",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Indeferimento da petição inicial"
+},
+{
+"cod": "11375",
+"nome": "Inexistência de bens penhoráveis",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Inexistência de bens penhoráveis"
+},
+{
+"cod": "15249",
+"nome": "Morte do Adolescente/Socioeducando",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Morte do Adolescente/Socioeducando"
+},
+{
+"cod": "457",
+"nome": "Paralisação por negligência das partes",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Paralisação por negligência das partes"
+},
+{
+"cod": "12325",
+"nome": "Perda do objeto",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Perda do objeto"
+},
+{
+"cod": "460",
+"nome": "Perempção, litispendência ou coisa julgada",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Perempção, litispendência ou coisa julgada"
+},
+{
+"cod": "12617",
+"nome": "Renúncia",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Renúncia"
+},
+{
+"cod": "15245",
+"nome": "Unificação de Medida Socioeducativa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Extinção > Unificação de Medida Socioeducativa"
+},
+{
+"cod": "15260",
+"nome": "Homologada a Remissão",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão"
+},
+{
+"cod": "15266",
+"nome": "Advertência",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão > Advertência"
+},
+{
+"cod": "15261",
+"nome": "Justiça Restaurativa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão > Justiça Restaurativa"
+},
+{
+"cod": "15263",
+"nome": "Liberdade Assistida",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão > Liberdade Assistida"
+},
+{
+"cod": "15264",
+"nome": "Prestação de Serviços à Comunidade",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão > Prestação de Serviços à Comunidade"
+},
+{
+"cod": "15265",
+"nome": "Reparação do Dano",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão > Reparação do Dano"
+},
+{
+"cod": "15262",
+"nome": "Sem Medida Socioeducativa",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão > Sem Medida Socioeducativa"
+},
+{
+"cod": "11394",
+"nome": "Homologada a Remissão",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Homologada a Remissão"
+},
+{
+"cod": "10961",
+"nome": "Impronúncia",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Impronúncia"
+},
+{
+"cod": "15408",
+"nome": "Não Conhecimento de Embargos de Declaração",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Não Conhecimento de Embargos de Declaração"
+},
+{
+"cod": "235",
+"nome": "Não Conhecimento de recurso",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Não Conhecimento de recurso"
+},
+{
+"cod": "12458",
+"nome": "Não conhecimento do habeas corpus",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Não conhecimento do habeas corpus"
+},
+{
+"cod": "12319",
+"nome": "Não conhecimento do pedido",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Não conhecimento do pedido"
+},
+{
+"cod": "236",
+"nome": "Negação de Seguimento",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Negação de Seguimento"
+},
+{
+"cod": "12459",
+"nome": "Prejudicado",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Prejudicado"
+},
+{
+"cod": "10953",
+"nome": "Pronúncia",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Pronúncia"
+},
+{
+"cod": "230",
+"nome": "Recurso prejudicado",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Recurso prejudicado"
+},
+{
+"cod": "12709",
+"nome": "Registro de Candidatura",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura"
+},
+{
+"cod": "12712",
+"nome": "Anulação de Acórdão (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Cancelado)"
+},
+{
+"cod": "12713",
+"nome": "Anulação de Acórdão (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Cassado)"
+},
+{
+"cod": "12710",
+"nome": "Anulação de Acórdão (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Deferido)"
+},
+{
+"cod": "12711",
+"nome": "Anulação de Acórdao (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Anulação de Acórdao (Registro Indeferido)"
+},
+{
+"cod": "12714",
+"nome": "Anulação de Acórdão (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Anulação de Acórdão (Registro Sem Julgamento)"
+},
+{
+"cod": "14218",
+"nome": "Anulação de Sentença (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Anulação de Sentença (Registro Sem Julgamento)"
+},
+{
+"cod": "12717",
+"nome": "Não Conhecimento (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Não Conhecimento (Registro Cancelado)"
+},
+{
+"cod": "12718",
+"nome": "Não Conhecimento (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Não Conhecimento (Registro Cassado)"
+},
+{
+"cod": "12715",
+"nome": "Não Conhecimento (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Não Conhecimento (Registro Deferido)"
+},
+{
+"cod": "12716",
+"nome": "Não Conhecimento (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Não Conhecimento (Registro Indeferido)"
+},
+{
+"cod": "12719",
+"nome": "Não Conhecimento (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Não Conhecimento (Registro Sem Julgamento)"
+},
+{
+"cod": "12722",
+"nome": "Negação de Seguimento (Registro Cancelado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Negação de Seguimento (Registro Cancelado)"
+},
+{
+"cod": "12723",
+"nome": "Negação de Seguimento (Registro Cassado)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Negação de Seguimento (Registro Cassado)"
+},
+{
+"cod": "12720",
+"nome": "Negação de Seguimento (Registro Deferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Negação de Seguimento (Registro Deferido)"
+},
+{
+"cod": "12721",
+"nome": "Negação de Seguimento (Registro Indeferido)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Negação de Seguimento (Registro Indeferido)"
+},
+{
+"cod": "12724",
+"nome": "Negação de Seguimento (Registro Sem Julgamento)",
+"nivel": 4,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Registro de Candidatura > Negação de Seguimento (Registro Sem Julgamento)"
+},
+{
+"cod": "12184",
+"nome": "Suspensão Condicional do Processo",
+"nivel": 3,
+"caminho": "Magistrado > Julgamento > Sem Resolução de Mérito > Suspensão Condicional do Processo"
+},
+{
+"cod": "14092",
+"nome": "Voto",
+"nivel": 1,
+"caminho": "Magistrado > Voto"
+},
+{
+"cod": "14095",
+"nome": "Outros Votos",
+"nivel": 2,
+"caminho": "Magistrado > Voto > Outros Votos"
+},
+{
+"cod": "14094",
+"nome": "Voto Divergente Vencedor",
+"nivel": 2,
+"caminho": "Magistrado > Voto > Voto Divergente Vencedor"
+},
+{
+"cod": "14093",
+"nome": "Voto do Relator",
+"nivel": 2,
+"caminho": "Magistrado > Voto > Voto do Relator"
+}
+]

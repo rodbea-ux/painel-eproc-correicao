@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel da Unidade - eproc - Correição</title>
+<link rel="stylesheet" href="painel.css">
+<script src="tema.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="marca">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="12" width="4" height="9" rx="1.2" fill="currentColor" opacity=".55"/><rect x="10" y="7" width="4" height="14" rx="1.2" fill="currentColor" opacity=".8"/><rect x="17" y="3" width="4" height="18" rx="1.2" fill="currentColor"/></svg></span>
+      <div>
+        <div class="eyebrow">CGJ · Painel da Unidade · eproc</div>
+        <h1 id="unidade">Nenhuma coleta ainda</h1>
+        <div class="meta" id="meta">Abra o eproc na unidade desejada e clique em “Nova coleta”.</div>
+      </div>
+    </div>
+    <div class="acoes">
+      <label class="guardadas tema-sel">Tema <select id="tema" aria-label="Tema visual do painel (só aparência)"></select></label>
+      <label class="guardadas" id="guardadasWrap" hidden>Coletas guardadas <select id="guardadas" aria-label="Coletas guardadas neste navegador"></select></label>
+      <button type="button" class="btn prim" id="atualizar">Atualizar agora</button>
+      <details class="cfg">
+        <summary>Opções de coleta</summary>
+        <div class="cfg-in">
+          <label class="sw"><input type="checkbox" id="detalhado"> Coleta detalhada por processo</label>
+          <label class="sw"><input type="checkbox" id="eventos"> Ler eventos dos processos (amostra)</label>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<div class="app">
+<aside class="side" aria-label="Seções do painel"><nav id="nav"></nav></aside>
+<main class="conteudo">
+  <div id="avisos"></div>
+  <section class="card" id="cardCompSel" hidden>
+    <div class="card-head">
+      <div><h2>Extração por competência</h2><p class="nota" id="compSelNota"></p></div>
+      <div class="ag-ctl"><button type="button" class="btn btn-s" id="compColetar">Coletar competências da Unidade</button></div>
+    </div>
+    <div class="chips" id="compSelLista"></div>
+    <div class="ag-ctl" style="margin-top:10px">
+      <button type="button" class="btn btn-s btn-sec" id="compTodas">Marcar/desmarcar todas</button>
+      <button type="button" class="btn btn-s btn-sec" id="compAplicar">Aplicar ao painel</button>
+      <button type="button" class="btn btn-s" id="compExtrair">Extrair dados das selecionadas</button>
+    </div>
+  </section>
+  <section class="kpis" id="kpis"></section>
+  <section class="card" id="cardSoma" hidden>
+    <h2>Localizadores considerados na soma</h2>
+    <p class="nota" id="notaSoma"></p>
+    <div class="sx"><table id="tabSoma"></table></div>
+  </section>
+
+  <section class="card" id="cardPar60" hidden>
+    <h2>Processos parados há mais de 60 dias</h2>
+    <p class="nota" id="notaPar60"></p>
+    <p><button type="button" class="btn btn-s" id="par60Copiar" data-copiar="par60">Copiar números</button></p>
+    <div class="sx lp"><table id="tabPar60"></table></div>
+  </section>
+
+  <section class="card destaque" id="cardDist" hidden>
+    <h2>Distribuição mensal de ações por competência</h2>
+    <p class="nota" id="notaDist"></p>
+    <div class="lg-etapas" id="distTiles"></div>
+    <div class="dist" id="distBarras"></div>
+    <div class="sx"><table id="distTab"></table></div>
+  </section>
+
+  <section class="card" id="cardMovProc" hidden>
+    <h2>Remessas, redistribuições e baixas por mês</h2>
+    <p class="nota" id="notaMovProc"></p>
+    <div class="lg-etapas" id="movProcTiles"></div>
+    <div class="sx"><table id="movProcTab"></table></div>
+  </section>
+
+  <section class="card bi" id="cardBI">
+    <div class="card-head"><div><h2>Resumo da Unidade</h2><p class="nota" id="biNota"></p></div></div>
+    <div class="bi-grid" id="biGrid"></div>
+  </section>
+
+  <section class="card destaque" id="cardSit" hidden>
+    <h2>Situação processual (eproc)</h2>
+    <p class="nota" id="notaSit"></p>
+    <div class="lg-etapas" id="sitTiles"></div>
+    <div class="sx"><table id="sitTab"></table></div>
+    <div id="sitCruz" style="margin-top:14px"></div>
+  </section>
+
+  <section class="card" id="cardFluxo">
+    <div class="card-head">
+      <div>
+        <h2>Fluxo processual da unidade</h2>
+        <p class="nota" id="notaFluxo"></p>
+      </div>
+      <div class="ctl">
+        <label for="selClasse">Classe processual</label>
+        <select id="selClasse"><option value="">Todas as classes</option></select>
+      </div>
+    </div>
+    <div class="chips chips-sit" id="chipsSit"></div>
+    <div class="fluxo" id="fluxo"></div>
+    <div class="fluxo-sec" id="fluxoSec"></div>
+    <div class="legenda" id="legenda"></div>
+  </section>
+
+  <section class="card" id="cardFase" hidden>
+    <div class="card-head">
+      <div><h2 id="faseTitulo"></h2><p class="nota" id="faseNota"></p></div>
+      <button type="button" class="btn" id="fecharFase">Fechar</button>
+    </div>
+    <div class="grid">
+      <div class="sx"><table id="faseLocs"></table></div>
+      <div class="sx"><table id="faseAntigos"></table></div>
+    </div>
+  </section>
+
+  <section class="card destaque" id="cardOrient" hidden>
+    <h2>Determinações e recomendações à Unidade</h2>
+    <p class="nota" id="notaOrient"></p>
+    <div class="ori-barra"><label class="nota" for="prazoDet">Prazo para cumprimento das determinações (dias):</label> <input type="number" id="prazoDet" min="1" max="365" step="1" style="width:5.5em" aria-label="Prazo para cumprimento das determinações, em dias"> <span class="nota" id="prazoMsg"></span></div>
+    <div class="ori-barra"><button type="button" class="btn btn-s" id="oriIncluir">Incluir as marcadas no relatório da Unidade</button>
+      <button type="button" class="btn btn-s btn-sec" id="oriTodas">Marcar todas</button> <button type="button" class="btn btn-s btn-sec" id="oriNenhuma">Desmarcar todas</button>
+      <span class="nota" id="oriMsg"></span></div>
+    <div id="orientConc"></div>
+    <div class="sx" style="margin-top:12px"><table id="tabOrient"></table></div>
+  </section>
+
+  <section class="card destaque" id="cardConf" hidden>
+    <h2>Conferência cruzada dos números</h2>
+    <p class="nota" id="notaConf"></p>
+    <div class="sx"><table id="tabConf"></table></div>
+  </section>
+
+  <section class="card" id="cardEtapas">
+    <h2>Resumo por etapa</h2>
+    <p class="nota">Volume e tempo de cada etapa do fluxo. Clique numa linha para ver os localizadores da etapa.</p>
+    <div class="sx"><table id="tabFases"></table></div>
+  </section>
+
+  <section class="card" id="cardConc" hidden>
+    <h2>Conclusões ao magistrado</h2>
+    <p class="nota" id="notaConc"></p>
+    <details class="feriados-box"><summary>Feriados e dias sem expediente (contagem em dias úteis) <span id="feriadosResumo" class="nota"></span></summary>
+      <p class="nota">Os prazos e tempos do painel e do relatório são contados em dias úteis (CPC, art. 219). Já não contam: sábados, domingos, feriados nacionais (Lei nº 662/1949, com as alterações das Leis nº 6.802/1980 e nº 14.759/2023) e o período de 20 de dezembro a 20 de janeiro (CPC, art. 220). Também não contam os feriados e as suspensões de prazo cadastrados no eproc (tela de feriados, lida na coleta; lista abaixo). Se faltar algum dia, informe-o no campo, um por linha, no formato dd/mm/aaaa ou um intervalo dd/mm/aaaa a dd/mm/aaaa; fica salvo neste navegador e vale para todas as unidades.</p>
+      <div class="nota" id="feriadosEprocInfo"></div>
+      <textarea id="feriadosTxt" rows="4" style="width:100%" placeholder="Ex.: 16/02/2026&#10;03/04/2026&#10;04/06/2026"></textarea>
+      <button type="button" class="btn btn-s" id="feriadosAplicar">Aplicar</button> <span id="feriadosMsg" class="nota"></span>
+    </details>
+    <div class="lg-etapas" id="concTipos"></div>
+    <div class="sx"><table id="concLocs"></table></div>
+    <div class="lista-procs" id="concLista"></div>
+    <div id="concEventos" style="margin-top:14px"></div>
+  </section>
+
+  <section class="card destaque" id="cardProd" hidden>
+    <h2>Produtividade dos magistrados</h2>
+    <div class="prod-per">
+      <label>De <input type="date" id="prodIni"></label>
+      <label>até <input type="date" id="prodFim"></label>
+      <button type="button" class="btn" id="prodApurar" title="Pesquisa, no eproc, os processos movimentados no período e lê os eventos deles (somente consulta)">Apurar no eproc</button>
+      <span class="nota" id="prodProg"></span>
+    </div>
+    <div class="chips" id="prodAtalhos"></div>
+    <div id="prodStatus"></div>
+    <p class="nota" id="notaProd"></p>
+    <div class="lg-etapas" id="prodTiles"></div>
+    <p class="nota" id="prodListaNota"></p>
+    <div class="sx"><table id="prodTab"></table></div>
+    <div id="prodLista" class="lista-procs" hidden></div>
+    <div id="prodDD" hidden></div>
+    <div id="prodServ" hidden></div>
+    <div id="prodDet"></div>
+    <div id="prodAT" hidden></div>
+    <div id="prodMin" hidden></div>
+    <div id="magTempos"></div>
+  </section>
+
+  <section class="card" id="cardPessoas" hidden>
+    <h2>Juízes leigos e conciliadores</h2>
+    <p class="nota" id="notaPessoas"></p>
+    <div class="lg-etapas" id="pessoasTiles"></div>
+    <div id="pessoasCorpo"></div>
+  </section>
+
+  <section class="card destaque" id="cardLeigo" hidden>
+    <h2>Remessas aos juízes leigos</h2>
+    <p class="nota" id="notaLeigo"></p>
+    <div class="lg-etapas" id="leigoEtapas"></div>
+    <div id="leigoTipos"></div>
+    <div class="bars" id="leigoFaixas"></div>
+    <div class="sx" style="margin-top:14px"><table id="leigoLocs"></table></div>
+    <div class="lista-procs" id="leigoLista"></div>
+    <div id="leigoRemessas" style="margin-top:14px"></div>
+  </section>
+
+  <section class="card" id="cardSec" hidden>
+    <h2>Atos da secretaria</h2>
+    <p class="nota" id="notaSec"></p>
+    <div id="secCorpo"></div>
+  </section>
+
+  <section class="card" id="cardComp" hidden>
+    <h2>Competência da Unidade e referências normativas</h2>
+    <p class="nota" id="notaComp"></p>
+    <div class="comp-sel-box" id="compSel"></div>
+    <div id="compAcervo"></div>
+    <div id="compCtl"></div>
+    <details class="comp-normas"><summary>Referências normativas consideradas pelo painel</summary>
+      <div class="sx"><table id="compNormas"></table></div>
+      <h3 class="sub">Normas do TJPR e da CGJ a considerar (preenchido por você)</h3>
+      <p class="nota">O painel não cita artigos de normas do TJPR para não arriscar referência incorreta. Indique aqui os dispositivos aplicáveis a cada competência; o texto fica salvo neste navegador e entra no relatório da Unidade.</p>
+      <div id="compTJPR"></div>
+    </details>
+  </section>
+
+  <section class="card" id="cardReq" hidden>
+    <h2>Precatórios e requisições de pequeno valor (RPV)</h2>
+    <p class="nota" id="notaReq"></p>
+    <div class="lg-etapas" id="reqEtapas"></div>
+    <div id="reqComp"></div>
+    <div id="reqModelo"></div>
+    <div class="grid">
+      <div class="sx"><table id="reqLocs"></table></div>
+      <div class="sx"><table id="reqAbertas"></table></div>
+    </div>
+    <div id="reqTela"></div>
+  </section>
+
+  <section class="card" id="cardAlv" hidden>
+    <h2>Alvarás e depósitos judiciais</h2>
+    <p class="nota" id="notaAlv"></p>
+    <div class="lg-etapas" id="alvEtapas"></div>
+    <div class="grid">
+      <div class="sx"><table id="alvLocs"></table></div>
+      <div class="sx"><table id="alvAntigos"></table></div>
+    </div>
+  </section>
+
+  <section class="card" id="cardAud" hidden>
+    <h2>Audiências por responsável</h2>
+    <p class="nota" id="notaAud"></p>
+    <div class="chips" id="chipsAud"></div>
+    <div class="sx"><table id="tabAudResp"></table></div>
+    <div class="sx" style="margin-top:14px"><table id="tabAudLocs"></table></div>
+    <div id="audEventos" style="margin-top:14px"></div>
+  </section>
+
+  <section class="card" id="cardAgenda" hidden>
+    <div class="card-head">
+      <div><h2>Agenda semanal de audiências</h2><p class="nota" id="agendaNota"></p></div>
+      <div class="ag-ctl">
+        <label>De <input type="date" id="agIni"></label>
+        <label>até <input type="date" id="agFim"></label>
+        <button type="button" class="btn btn-s btn-sec" id="agAnt" aria-label="Semana anterior">◀</button>
+        <span id="agSemana"></span>
+        <button type="button" class="btn btn-s btn-sec" id="agProx" aria-label="Próxima semana">▶</button>
+        <button type="button" class="btn btn-s" id="agPng">Exportar imagem (PNG)</button>
+      </div>
+    </div>
+    <div class="chips" id="agAtalhos"></div>
+    <div class="lg-etapas" id="agUltima"></div>
+    <div class="chips" id="agTipos"></div>
+    <div class="ag-cv"><canvas id="cvAgenda" width="1400" height="700"></canvas></div>
+    <div id="agCal" style="margin-top:12px"></div>
+  </section>
+
+  <section class="card" id="cardPauta" hidden>
+    <h2>Pauta de audiências (Relatório de Audiências do eproc)</h2>
+    <p class="nota" id="pautaNota"></p>
+    <div id="pautaCorpo"></div>
+  </section>
+
+  <section class="card" id="cardTempo" hidden>
+    <h2>Idade do acervo e duração dos processos</h2>
+    <p class="nota" id="tempoNota"></p>
+    <div class="lg-etapas" id="tempoTiles"></div>
+    <div class="grid">
+      <div><h3 class="sub">Ativos por tempo desde a autuação</h3><div class="bars" id="tempoFaixas"></div></div>
+      <div><h3 class="sub">Ativos mais antigos (autuação)</h3><div class="sx"><table id="tabMaisAntigos"></table></div></div>
+    </div>
+  </section>
+
+
+  <section class="card" id="cardLitig" hidden>
+    <h2>Maiores litigantes</h2>
+    <p class="nota" id="notaLitig"></p>
+    <div class="lg-etapas" id="litigTiles"></div>
+    <div class="sx"><table id="tabLitig"></table></div>
+  </section>
+
+  <section class="card" id="cardAuto" hidden>
+    <div class="card-head">
+      <div><h2>Automatizações ativas</h2><p class="nota" id="notaAuto"></p></div>
+      <div class="ctl-auto">
+        <select id="selGrupoAuto" aria-label="Grupo de regras da unidade"></select>
+        <input type="search" id="buscaAuto" placeholder="Buscar localizador, evento ou critério" aria-label="Buscar nas automatizações">
+      </div>
+    </div>
+    <div class="chips" id="chipsAuto"></div>
+    <div class="regras" id="regras"></div>
+  </section>
+
+  <section class="card" id="cardLoc" hidden>
+    <h2>Processos por localizador</h2>
+    <p class="nota" id="notaLoc"></p>
+    <div class="grid">
+      <div><h3 class="sub" id="tLocOrg">Localizadores do órgão</h3><div id="barLocOrg" class="bars"></div></div>
+      <div><h3 class="sub" id="tLocSis">Localizadores de sistema</h3><div id="barLocSis" class="bars"></div></div>
+    </div>
+  </section>
+
+  <section class="card" id="cardAntigos" hidden>
+    <h2>Processos parados há mais tempo</h2>
+    <p class="nota">Dias desde o último evento, na classe selecionada. Cada processo aparece uma vez; “Também está em” lista os outros localizadores em que o processo está na coleta detalhada.</p>
+    <div class="sx"><table id="tabAntigos"></table></div>
+  </section>
+
+  <section class="card destaque" id="cardRel">
+    <h2>Relatório da Unidade</h2>
+    <p class="nota">Reúne os dados do painel (visão geral, situação processual, competência e referências normativas, fluxo por etapa, conclusões pela situação processual e pelos localizadores, juízes leigos, alvarás, audiências e agenda, automação, conferência cruzada e localizadores) e, ao final, o texto correicional: situação constatada, inconsistências e pontos de atenção, determinações (com prazo), recomendações, acompanhamento do cumprimento, disposições finais e o detalhamento dos pontos marcados no card “Determinações e recomendações à Unidade” (use “Incluir as marcadas no relatório” para atualizá-lo). O texto abaixo é editável; as alterações ficam salvas neste navegador e entram no relatório exportado.</p>
+    <div class="rel-op">
+      <label><input type="checkbox" id="relAnon" checked> Trocar nomes de pessoas (localizadores, magistrados, juízes leigos, conciliadores e partes pessoa física) por identificação genérica</label>
+      <label><input type="checkbox" id="relNums"> Incluir anexo com os números dos processos acima das referências</label>
+    </div>
+    <details class="rel-itens-box" id="relItensBox">
+      <summary><b>Itens do relatório</b> <span id="relItensResumo" class="nota"></span></summary>
+      <p class="nota">Por padrão, todos os itens entram no relatório. Use “Retirar do relatório” para tirar um item (e, se for uma seção, os subitens dela) do PDF, do HTML e do Word; “Incluir no relatório” o devolve. A escolha fica salva neste navegador e vale para as próximas unidades até ser alterada. A lista mostra os itens que existem nos dados desta coleta.</p>
+      <div class="rel-acoes"><button type="button" class="btn btn-s btn-sec" id="relItensTodos">Incluir todos</button> <button type="button" class="btn btn-s btn-sec" id="relItensNenhum">Retirar todos</button></div>
+      <div class="sx"><table id="relItens" class="rel-itens"></table></div>
+    </details>
+    <div class="rel-acoes">
+      <button type="button" class="btn" id="relImprimir">Imprimir / salvar em PDF</button>
+      <button type="button" class="btn" id="relWord">Baixar para Word (.docx)</button>
+      <button type="button" class="btn" id="relHtml">Baixar HTML</button>
+      <button type="button" class="btn btn-sec" id="relRegerar">Gerar novo texto a partir dos dados</button>
+    </div>
+    <h3 class="sub">Determinações e recomendações (texto editável)</h3>
+    <div id="relTexto" class="rel-texto" contenteditable="true" spellcheck="true" aria-label="Texto final do relatório, editável"></div>
+    <p class="nota" id="relSalvo"></p>
+  </section>
+</main>
+</div>
+<script src="tpu.js"></script>
+<script src="classificacao.js"></script>
+<script src="competencias.js"></script>
+<script src="produtividade.js"></script>
+<script src="situacao.js"></script>
+<script src="painel.js"></script>
+<script src="docx.js"></script>
+<script src="relatorio.js"></script>
+<script src="graficos.js"></script>
+<script src="atualizacao.js"></script>
+</body>
+</html>

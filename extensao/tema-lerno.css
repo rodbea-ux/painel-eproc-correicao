@@ -1,0 +1,116 @@
+/* =====================================================================
+   Tema “Modelo 3 – Lerno” (v0.38), inspirado no modelo Learning Analytics Dashboard (Lerno):
+   folha branca sobre fundo lavanda, sem sombras, divisórias finas, números grandes de peso médio,
+   verde/vermelho para variação, selos cinza-claros em pílula, botão principal preto e
+   barra em degradê coral → âmbar → verde. Só aparência: dados e estrutura não mudam.
+   ===================================================================== */
+:root{color-scheme:light;--bg:#e7e2ee;--sheet:#fff;--surface:#fff;--surface-solid:#fff;--surface-2:#f4f4f6;--border:#e7e7ea;--text:#16171a;--muted:#75777e;
+--primary:#1f9d4c;--primary-2:#5fc27f;--accent:#1f9d4c;--head:#fff;--head-ink:#16171a;--axis:#dcdce0;--grid:#efeff2;--sombra:none;
+--series-1:#5fc27f;--series-2:#f2836b;--series-3:#f5bf4f;--series-4:#a99cf0;--series-5:#4fb6c9;--series-6:#e98fb4;--series-7:#8bcf5a;--series-8:#d9534f;--series-neutro:#d6d6db;
+--seq-1:#cdeed6;--seq-2:#f8dc8e;--seq-3:#f5bf4f;--seq-4:#f2956b;--seq-5:#e05a4c;
+--st-bom:#1f9d4c;--st-alerta:#f2b33d;--st-serio:#f2836b;--st-critico:#d9443b;--st-baixo:#b4b6bc;
+--ok:#1f9d4c;--warn:#c27a10;--crit:#d9443b;--sv-ok:#5fc27f;--sv-a1:#f5bf4f;--sv-a2:#f2956b;--sv-crit:#e05a4c;--sv-none:#c4c5ca}
+body{background:var(--bg);color:var(--text);padding:28px;font:14px/1.5 Inter,"SF Pro Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.top,.app{background:var(--sheet);max-width:1560px;margin:0 auto}
+.top{color:var(--text);border:0;border-bottom:1px solid var(--border)}
+.top-in{padding:24px 32px}
+.logo{width:44px;height:44px;border-radius:12px;background:#16171a;color:#8be0a4}
+.top .eyebrow{opacity:1;color:var(--muted);font-weight:500;letter-spacing:.06em}
+.top h1{font-size:30px;font-weight:500;letter-spacing:-.02em}
+.top .meta{opacity:1;color:var(--muted)}
+.btn{border-radius:999px;padding:9px 18px;background:#fff;border:1px solid var(--border);font-weight:500}
+.btn:hover{background:var(--surface-2);border-color:var(--border)}
+.top .btn.prim{background:#16171a;color:#fff;border-color:#16171a;border-radius:999px}
+.top .btn.prim:hover{background:#2b2d31}
+.btn.btn-sec{background:var(--surface-2);border-color:transparent}
+.cfg{border:1px solid var(--border);border-radius:999px;background:#fff}
+.cfg>summary{color:var(--text);font-weight:500;padding:8px 16px}
+.cfg-in{border-radius:16px;box-shadow:0 18px 40px -16px rgba(0,0,0,.2)}
+.guardadas{color:var(--muted);font-weight:500}
+.guardadas select{border-radius:999px;padding:8px 14px;background:#fff;border:1px solid var(--border)}
+
+/* Folha: menu à esquerda separado por divisória */
+.app{gap:0;padding:0}
+.side{border-right:1px solid var(--border);padding:24px 14px}
+.nav-g>span{color:#a2a4aa;font-weight:500}
+#nav a{border-left:0;border-radius:999px;padding:7px 12px;color:var(--muted)}
+#nav a:hover{background:var(--surface-2);color:var(--text)}
+#nav a.on{background:var(--surface-2);color:var(--text);font-weight:600}
+main.conteudo{padding:8px 32px 48px;gap:0}
+
+/* Cartões sem caixa: seções separadas por linhas finas */
+.card,.card.destaque{background:transparent;border:0;border-bottom:1px solid var(--border);border-radius:0;box-shadow:none;padding:30px 0}
+.card h2{font-size:21px;font-weight:500;letter-spacing:-.015em}
+.card.destaque>h2::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-left:10px;vertical-align:4px}
+.nota{color:var(--muted)}
+.sub{font-weight:500}
+#avisos{padding-top:18px}
+
+/* Indicadores: número principal grande (como “98”), demais em colunas com divisória */
+.kpis{gap:0;padding:26px 0;border-bottom:1px solid var(--border)}
+.kpi{background:transparent;border:0;border-radius:0;box-shadow:none;padding:6px 22px;border-left:1px solid var(--border)}
+.kpi .l{color:var(--text);font-weight:500;font-size:13px}
+.kpi .v{font-weight:500;letter-spacing:-.02em}
+.kpi .s{color:var(--muted)}
+.kpi:first-child{border-left:0;padding-left:0}
+.kpi:first-child .v{font-size:72px;line-height:1;letter-spacing:-.05em;font-weight:500}
+.kpi:first-child::after{content:"";display:block;height:10px;margin-top:12px;border-radius:999px;background:linear-gradient(90deg,#f6988a,#f8c46d 45%,#8fdc93);filter:saturate(1.05);box-shadow:0 8px 18px -8px rgba(240,140,110,.6)}
+@media (min-width:1280px){.kpi:nth-child(5){border-left:0;padding-left:0}}
+
+/* Blocos-resumo: sem caixa, número grande, divisória à esquerda */
+.lg-etapas{gap:0}
+.lg-et{background:transparent;border:0;border-left:1px solid var(--border);border-radius:0;padding:8px 18px}
+.lg-et:first-child{border-left:0;padding-left:0}
+.lg-et .l{font-weight:500;color:var(--text)}
+.lg-et .v{font-weight:500;font-size:30px;letter-spacing:-.02em}
+.lg-et.lg-princ{background:transparent;border-color:var(--border)}
+.lg-et.lg-princ .v{color:var(--primary)}
+.lg-et.lg-urg{background:transparent;border-color:var(--border)}
+.lg-et.lg-urg .v{color:var(--crit)}
+.lg-et.clic:hover{background:var(--surface-2);border-radius:12px}
+.lg-et[data-on],.bar[data-on]{box-shadow:none;background:var(--surface-2);border-radius:12px}
+
+/* Selos, filtros e campos */
+.tag,.pill,.rg-tipo,.bi-tag.neutra{border-radius:999px;background:var(--surface-2);border:0;color:var(--text);font-weight:500}
+.pill.ok{color:var(--ok);background:#e6f6ec}.pill.no,.pill.crit{color:var(--crit);background:#fdecea}
+.chip{border-radius:999px;background:#fff;border:1px solid var(--border);padding:7px 16px}
+.chip.on{background:#16171a;border-color:#16171a;color:#fff}
+.ctl select,#buscaAuto,.ctl-auto select,.ctl-auto input,.prod-per input[type=date],.sel-tipo,.sel-fase{border-radius:999px;background:#fff;border:1px solid var(--border);padding:8px 14px}
+.aviso{border-radius:14px;background:#fff8ec;border:1px solid #f6e2bf}
+.ok-box{border-radius:14px;background:#eef9f1;border:1px solid #cdebd6}
+details{border-radius:14px;background:#fff;border-color:var(--border)}
+pre{border-radius:14px;background:var(--surface-2);border:0}
+.conf-ok{background:#e6f6ec;color:#1b7d3f}.conf-div{background:#fdecea;color:#b8322a}.conf-aten{background:#fff4dc;color:#8a5a00}.conf-na{background:var(--surface-2);color:var(--muted)}
+
+/* Tabelas como a lista “Top learners”: sem cabeçalho pesado, linhas altas */
+th{background:#fff;color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500;font-size:12px;border-bottom:1px solid var(--border)}
+th,td{padding:12px 10px;border-bottom:1px solid #f0f0f2}
+tbody tr:hover td{background:#fafafb}
+tr.sel td{background:#eef9f1}
+
+/* Gráficos */
+.bi-grid{gap:0;overflow:hidden}
+.bi-card{background:transparent;border:0;border-radius:0;border-left:1px solid var(--border);margin-left:-1px;padding:16px 22px}
+.bi-card h3{font-size:16px;font-weight:500}
+.bi-cols{height:200px;gap:8px}
+.bi-ct{border-bottom:1px solid var(--border)}
+.bi-ct i{width:min(40px,78%);border-radius:10px 10px 4px 4px;opacity:.9;box-shadow:0 10px 18px -10px rgba(0,0,0,.25)}
+.bi-ht{border-left:0;height:12px;background:var(--surface-2);border-radius:999px;overflow:hidden}
+.bi-ht i{border-radius:999px}
+.bi-stack{border-radius:999px;gap:3px}
+.bi-link{color:var(--text);background:var(--surface-2);border-radius:999px;padding:6px 14px;font-weight:500}
+.bi-tip{border-radius:12px}
+.bar .t{height:12px;border-radius:999px;background:var(--surface-2)}
+.bar .t i{border-radius:999px}
+.dist-b{height:16px;border-radius:999px;gap:2px;background:var(--surface-2)}
+.no{border-radius:16px;background:#fff;border:1px solid var(--border);border-left:5px solid var(--sv);box-shadow:none}
+.no:hover{border-color:#c9cacf;border-left-color:var(--sv)}
+.no.sel{box-shadow:0 0 0 2px #16171a}
+.no-q{font-weight:500}
+.selo{border-radius:999px}
+.regra,.rg-fase{border-radius:14px;background:#fff}
+.rel-texto{border-radius:14px}
+.ag-cv{border-radius:14px}
+@media (max-width:1100px){body{padding:0}.side{border-right:0;border-bottom:1px solid var(--border);background:#fff;margin:0;padding:8px 16px}main.conteudo{padding:0 16px 40px}.top-in{padding:18px 16px}.bi-card{border-left:0;border-top:1px solid var(--border)}}
+@media (max-width:700px){.kpi{border-left:0;padding:8px 0}.kpi:first-child .v{font-size:56px}.lg-et{border-left:0;padding-left:0}}
+@media print{body{padding:0}}

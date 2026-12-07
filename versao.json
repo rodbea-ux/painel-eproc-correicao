@@ -1,0 +1,8 @@
+{
+ "versao": "1.0.34",
+ "data": "07/12/2026",
+ "novidades": [
+  "O título do relatório passou de “INFORMAÇÕES DO EPROC PARA CORREIÇÃO” para “CORREIÇÃO - EPROC” (capa, título da página, rodapé, arquivo do Word e propriedades do documento).",
+  "A seção editável do relatório exportado passou a se chamar “Determinações e recomendações”."
+ ]
+}

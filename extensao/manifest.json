@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Painel da Unidade - eproc - Correição",
+  "version": "1.0.34",
+  "description": "Lê, somente para consulta, telas do eproc já abertas com o login do usuário e mostra a situação da unidade num painel local.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://*.tjpr.jus.br/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.tjpr.jus.br/*"
+      ],
+      "js": [
+        "silenciar.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://*.tjpr.jus.br/*"
+      ],
+      "js": [
+        "tpu.js",
+        "classificacao.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Abrir o Painel da Unidade - eproc - Correição"
+  }
+}

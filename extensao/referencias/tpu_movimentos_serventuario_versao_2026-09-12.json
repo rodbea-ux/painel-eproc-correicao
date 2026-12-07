@@ -1,0 +1,1772 @@
+[
+{
+"cod": "865",
+"nome": "Arquivista",
+"nivel": 1,
+"caminho": "Serventuário > Arquivista"
+},
+{
+"cod": "870",
+"nome": "Autos Eliminados",
+"nivel": 2,
+"caminho": "Serventuário > Arquivista > Autos Eliminados"
+},
+{
+"cod": "869",
+"nome": "Entrega definitiva dos autos",
+"nivel": 2,
+"caminho": "Serventuário > Arquivista > Entrega definitiva dos autos"
+},
+{
+"cod": "866",
+"nome": "Guarda Intermediária",
+"nivel": 2,
+"caminho": "Serventuário > Arquivista > Guarda Intermediária"
+},
+{
+"cod": "867",
+"nome": "Guarda Permanente",
+"nivel": 2,
+"caminho": "Serventuário > Arquivista > Guarda Permanente"
+},
+{
+"cod": "12029",
+"nome": "Recebe Teste",
+"nivel": 2,
+"caminho": "Serventuário > Arquivista > Recebe Teste"
+},
+{
+"cod": "977",
+"nome": "Recebimento",
+"nivel": 2,
+"caminho": "Serventuário > Arquivista > Recebimento"
+},
+{
+"cod": "978",
+"nome": "Remessa",
+"nivel": 2,
+"caminho": "Serventuário > Arquivista > Remessa"
+},
+{
+"cod": "12522",
+"nome": "Auxiliar da Justiça",
+"nivel": 1,
+"caminho": "Serventuário > Auxiliar da Justiça"
+},
+{
+"cod": "12523",
+"nome": "Conciliador",
+"nivel": 2,
+"caminho": "Serventuário > Auxiliar da Justiça > Conciliador"
+},
+{
+"cod": "12528",
+"nome": "Conciliação",
+"nivel": 3,
+"caminho": "Serventuário > Auxiliar da Justiça > Conciliador > Conciliação"
+},
+{
+"cod": "12531",
+"nome": "Frutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Conciliador > Conciliação > Frutífera"
+},
+{
+"cod": "12532",
+"nome": "Infrutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Conciliador > Conciliação > Infrutífera"
+},
+{
+"cod": "12608",
+"nome": "Parcial",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Conciliador > Conciliação > Parcial"
+},
+{
+"cod": "15711",
+"nome": "Facilitador",
+"nivel": 2,
+"caminho": "Serventuário > Auxiliar da Justiça > Facilitador"
+},
+{
+"cod": "15712",
+"nome": "Realização Frutífera de Procedimentos Restaurativos",
+"nivel": 3,
+"caminho": "Serventuário > Auxiliar da Justiça > Facilitador > Realização Frutífera de Procedimentos Restaurativos"
+},
+{
+"cod": "15713",
+"nome": "Realização Infrutífera de Procedimentos Restaurativos",
+"nivel": 3,
+"caminho": "Serventuário > Auxiliar da Justiça > Facilitador > Realização Infrutífera de Procedimentos Restaurativos"
+},
+{
+"cod": "12524",
+"nome": "Juiz Leigo",
+"nivel": 2,
+"caminho": "Serventuário > Auxiliar da Justiça > Juiz Leigo"
+},
+{
+"cod": "12530",
+"nome": "Conciliação",
+"nivel": 3,
+"caminho": "Serventuário > Auxiliar da Justiça > Juiz Leigo > Conciliação"
+},
+{
+"cod": "12533",
+"nome": "Frutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Juiz Leigo > Conciliação > Frutífera"
+},
+{
+"cod": "12534",
+"nome": "Infrutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Juiz Leigo > Conciliação > Infrutífera"
+},
+{
+"cod": "12609",
+"nome": "Parcial",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Juiz Leigo > Conciliação > Parcial"
+},
+{
+"cod": "12529",
+"nome": "Decisão",
+"nivel": 3,
+"caminho": "Serventuário > Auxiliar da Justiça > Juiz Leigo > Decisão"
+},
+{
+"cod": "12525",
+"nome": "Mediador",
+"nivel": 2,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador"
+},
+{
+"cod": "12526",
+"nome": "Conciliação",
+"nivel": 3,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Conciliação"
+},
+{
+"cod": "12535",
+"nome": "Frutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Conciliação > Frutífera"
+},
+{
+"cod": "12536",
+"nome": "Infrutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Conciliação > Infrutífera"
+},
+{
+"cod": "12610",
+"nome": "Parcial",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Conciliação > Parcial"
+},
+{
+"cod": "12527",
+"nome": "Mediação",
+"nivel": 3,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Mediação"
+},
+{
+"cod": "12540",
+"nome": "Frutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Mediação > Frutífera"
+},
+{
+"cod": "12539",
+"nome": "Infrutífera",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Mediação > Infrutífera"
+},
+{
+"cod": "12537",
+"nome": "Não-realizada",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Mediação > Não-realizada"
+},
+{
+"cod": "12611",
+"nome": "Parcial",
+"nivel": 4,
+"caminho": "Serventuário > Auxiliar da Justiça > Mediador > Mediação > Parcial"
+},
+{
+"cod": "15",
+"nome": "Contador",
+"nivel": 1,
+"caminho": "Serventuário > Contador"
+},
+{
+"cod": "16",
+"nome": "Cálculo",
+"nivel": 2,
+"caminho": "Serventuário > Contador > Cálculo"
+},
+{
+"cod": "480",
+"nome": "Atualização de conta",
+"nivel": 3,
+"caminho": "Serventuário > Contador > Cálculo > Atualização de conta"
+},
+{
+"cod": "478",
+"nome": "Cálculo de Liquidação",
+"nivel": 3,
+"caminho": "Serventuário > Contador > Cálculo > Cálculo de Liquidação"
+},
+{
+"cod": "479",
+"nome": "Custas",
+"nivel": 3,
+"caminho": "Serventuário > Contador > Cálculo > Custas"
+},
+{
+"cod": "481",
+"nome": "Tributos",
+"nivel": 3,
+"caminho": "Serventuário > Contador > Cálculo > Tributos"
+},
+{
+"cod": "979",
+"nome": "Recebimento",
+"nivel": 2,
+"caminho": "Serventuário > Contador > Recebimento"
+},
+{
+"cod": "980",
+"nome": "Remessa",
+"nivel": 2,
+"caminho": "Serventuário > Contador > Remessa"
+},
+{
+"cod": "18",
+"nome": "Distribuidor",
+"nivel": 1,
+"caminho": "Serventuário > Distribuidor"
+},
+{
+"cod": "12297",
+"nome": "Atribuição de competência",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Atribuição de competência"
+},
+{
+"cod": "22",
+"nome": "Baixa Definitiva",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Baixa Definitiva"
+},
+{
+"cod": "488",
+"nome": "Cancelamento de Distribuição",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Cancelamento de Distribuição"
+},
+{
+"cod": "26",
+"nome": "Distribuição",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Distribuição"
+},
+{
+"cod": "15789",
+"nome": "Processo Desmembrado",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Processo Desmembrado"
+},
+{
+"cod": "981",
+"nome": "Recebimento",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Recebimento"
+},
+{
+"cod": "36",
+"nome": "Redistribuição",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Redistribuição"
+},
+{
+"cod": "12296",
+"nome": "Registro Processual",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Registro Processual"
+},
+{
+"cod": "982",
+"nome": "Remessa",
+"nivel": 2,
+"caminho": "Serventuário > Distribuidor > Remessa"
+},
+{
+"cod": "48",
+"nome": "Escrivão/Diretor de Secretaria/Secretário Jurídico",
+"nivel": 1,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico"
+},
+{
+"cod": "15730",
+"nome": "Acompanhamento de Medida Protetiva de Urgência - Lei Maria da Penha",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Acompanhamento de Medida Protetiva de Urgência - Lei Maria da Penha"
+},
+{
+"cod": "12102",
+"nome": "Adiamento do julgamento (CPC, art. 935)",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Adiamento do julgamento (CPC, art. 935)"
+},
+{
+"cod": "135",
+"nome": "Apensamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Apensamento"
+},
+{
+"cod": "861",
+"nome": "Arquivamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Arquivamento"
+},
+{
+"cod": "14998",
+"nome": "Arquivamento Provisório - Adolescente Aguardando Apreensão",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Arquivamento > Arquivamento Provisório - Adolescente Aguardando Apreensão"
+},
+{
+"cod": "14997",
+"nome": "Arquivamento Provisório - Aguardando Captura de Réu Condenado",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Arquivamento > Arquivamento Provisório - Aguardando Captura de Réu Condenado"
+},
+{
+"cod": "246",
+"nome": "Definitivo",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Arquivamento > Definitivo"
+},
+{
+"cod": "245",
+"nome": "Provisório",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Arquivamento > Provisório"
+},
+{
+"cod": "12292",
+"nome": "Ato cumprido pela parte ou interessado",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Ato cumprido pela parte ou interessado"
+},
+{
+"cod": "12293",
+"nome": "Ato cumprido pela parte ou interessado (sem atributo)",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Ato cumprido pela parte ou interessado > Ato cumprido pela parte ou interessado (sem atributo)"
+},
+{
+"cod": "12294",
+"nome": "Comparecimento do Réu/Apenado",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Ato cumprido pela parte ou interessado > Comparecimento do Réu/Apenado"
+},
+{
+"cod": "12295",
+"nome": "Depósito de Bens/Dinheiro",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Ato cumprido pela parte ou interessado > Depósito de Bens/Dinheiro"
+},
+{
+"cod": "11383",
+"nome": "Ato ordinatório",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Ato ordinatório"
+},
+{
+"cod": "970",
+"nome": "Audiência",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência"
+},
+{
+"cod": "12739",
+"nome": "Admonitória",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Admonitória"
+},
+{
+"cod": "15050",
+"nome": "Audiência Concentrada Infracional",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Audiência Concentrada Infracional"
+},
+{
+"cod": "15049",
+"nome": "Audiência Concentrada Protetiva",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Audiência Concentrada Protetiva"
+},
+{
+"cod": "15427",
+"nome": "Audiência de Admoestação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Audiência de Admoestação"
+},
+{
+"cod": "15045",
+"nome": "Audiência de Apresentação de Adolescente",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Audiência de Apresentação de Adolescente"
+},
+{
+"cod": "15188",
+"nome": "Audiência de Depoimento Especial",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Audiência de Depoimento Especial"
+},
+{
+"cod": "12624",
+"nome": "Audiência do art. 334 CPC",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Audiência do art. 334 CPC"
+},
+{
+"cod": "14096",
+"nome": "Audiência Pública",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Audiência Pública"
+},
+{
+"cod": "12741",
+"nome": "de Acolhimento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Acolhimento"
+},
+{
+"cod": "12740",
+"nome": "de Conciliação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Conciliação"
+},
+{
+"cod": "12742",
+"nome": "de Custódia",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Custódia"
+},
+{
+"cod": "12749",
+"nome": "de Instrução",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Instrução"
+},
+{
+"cod": "12750",
+"nome": "de Instrução e Julgamento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Instrução e Julgamento"
+},
+{
+"cod": "12743",
+"nome": "de Interrogatório",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Interrogatório"
+},
+{
+"cod": "12751",
+"nome": "de Julgamento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Julgamento"
+},
+{
+"cod": "12744",
+"nome": "de Justificação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Justificação"
+},
+{
+"cod": "12752",
+"nome": "de Mediação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > de Mediação"
+},
+{
+"cod": "12745",
+"nome": "do art. 16 da Lei 11.340",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > do art. 16 da Lei 11.340"
+},
+{
+"cod": "12746",
+"nome": "em Execução",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > em Execução"
+},
+{
+"cod": "12747",
+"nome": "Inicial",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Inicial"
+},
+{
+"cod": "15569",
+"nome": "Para Homologação de Acordo de Não Persecução Penal",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Para Homologação de Acordo de Não Persecução Penal"
+},
+{
+"cod": "12753",
+"nome": "Preliminar",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Audiência > Preliminar"
+},
+{
+"cod": "12260",
+"nome": "Autos restaurados",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Autos restaurados"
+},
+{
+"cod": "1052",
+"nome": "Bens Apreendidos",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Bens Apreendidos"
+},
+{
+"cod": "1055",
+"nome": "Cadastramento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Bens Apreendidos > Cadastramento"
+},
+{
+"cod": "1053",
+"nome": "Destinação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Bens Apreendidos > Destinação"
+},
+{
+"cod": "1054",
+"nome": "Destinação Parcial",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Bens Apreendidos > Destinação Parcial"
+},
+{
+"cod": "12289",
+"nome": "Cancelamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cancelamento"
+},
+{
+"cod": "15101",
+"nome": "Conclusão",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cancelamento > Conclusão"
+},
+{
+"cod": "15168",
+"nome": "De Liquidação, Cumprimento de Sentença ou Execução por Nulidade da Fase de Conhecimento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cancelamento > De Liquidação, Cumprimento de Sentença ou Execução por Nulidade da Fase de Conhecimento"
+},
+{
+"cod": "12290",
+"nome": "Documento Expedido",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cancelamento > Documento Expedido"
+},
+{
+"cod": "12291",
+"nome": "Movimentação processual",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cancelamento > Movimentação processual"
+},
+{
+"cod": "12186",
+"nome": "Cancelamento de Distribuição",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cancelamento de Distribuição"
+},
+{
+"cod": "15725",
+"nome": "Cientificação sobre Ausência de Localização do Devedor ou de seus Bens",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cientificação sobre Ausência de Localização do Devedor ou de seus Bens"
+},
+{
+"cod": "12284",
+"nome": "Citação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação"
+},
+{
+"cod": "15726",
+"nome": "Citação Expedida",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Citação Expedida"
+},
+{
+"cod": "15727",
+"nome": "Citação Não Realizada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Citação Não Realizada"
+},
+{
+"cod": "15721",
+"nome": "Citação Realizada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Citação Realizada"
+},
+{
+"cod": "12286",
+"nome": "Eletrônica",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Eletrônica"
+},
+{
+"cod": "12288",
+"nome": "Confirmada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Eletrônica > Confirmada"
+},
+{
+"cod": "15548",
+"nome": "Erro/Falha na Citação",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Eletrônica > Erro/Falha na Citação"
+},
+{
+"cod": "12287",
+"nome": "Expedida/Certificada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Eletrônica > Expedida/Certificada"
+},
+{
+"cod": "15246",
+"nome": "Não Confirmada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Eletrônica > Não Confirmada"
+},
+{
+"cod": "12285",
+"nome": "Em Secretaria/Comparecimento Espontâneo",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Citação > Em Secretaria/Comparecimento Espontâneo"
+},
+{
+"cod": "12281",
+"nome": "Comunicação eletrônica",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Comunicação eletrônica"
+},
+{
+"cod": "12283",
+"nome": "Confirmada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Comunicação eletrônica > Confirmada"
+},
+{
+"cod": "14961",
+"nome": "Erro ou Recusa na Comunicação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Comunicação eletrônica > Erro ou Recusa na Comunicação"
+},
+{
+"cod": "12282",
+"nome": "Expedida/Certificada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Comunicação eletrônica > Expedida/Certificada"
+},
+{
+"cod": "51",
+"nome": "Conclusão",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Conclusão"
+},
+{
+"cod": "14732",
+"nome": "Conversão de Autos Físicos em Eletrônicos",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Conversão de Autos Físicos em Eletrônicos"
+},
+{
+"cod": "15186",
+"nome": "Cooperação Judiciária",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cooperação Judiciária"
+},
+{
+"cod": "12276",
+"nome": "Cumprimento da pena",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cumprimento da pena"
+},
+{
+"cod": "12278",
+"nome": "Fim",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cumprimento da pena > Fim"
+},
+{
+"cod": "12279",
+"nome": "Fim",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cumprimento da pena > Fim"
+},
+{
+"cod": "12277",
+"nome": "Início",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cumprimento da pena > Início"
+},
+{
+"cod": "12280",
+"nome": "Interrupção",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cumprimento da pena > Interrupção"
+},
+{
+"cod": "12066",
+"nome": "Cumprimento de Levantamento da Suspensão",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cumprimento de Levantamento da Suspensão"
+},
+{
+"cod": "12065",
+"nome": "Cumprimento de Suspensão ou Sobrestamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Cumprimento de Suspensão ou Sobrestamento"
+},
+{
+"cod": "1051",
+"nome": "Decurso de Prazo",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Decurso de Prazo"
+},
+{
+"cod": "873",
+"nome": "Deliberação em Sessão",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberação em Sessão"
+},
+{
+"cod": "12198",
+"nome": "Deliberado em Sessão",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão"
+},
+{
+"cod": "15420",
+"nome": "Acolhimento de Proposta de Afetação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Acolhimento de Proposta de Afetação"
+},
+{
+"cod": "12203",
+"nome": "Adiado",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Adiado"
+},
+{
+"cod": "12273",
+"nome": "Convertido em diligência",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Convertido em diligência"
+},
+{
+"cod": "12272",
+"nome": "Declinada a competência",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Declinada a competência"
+},
+{
+"cod": "15021",
+"nome": "Destaque para Julgamento Presencial",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Destaque para Julgamento Presencial"
+},
+{
+"cod": "12199",
+"nome": "Julgado",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Julgado"
+},
+{
+"cod": "12201",
+"nome": "Liminar",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Julgado > Liminar"
+},
+{
+"cod": "12200",
+"nome": "Mérito",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Julgado > Mérito"
+},
+{
+"cod": "12212",
+"nome": "Prorrogação de PAD",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Julgado > Prorrogação de PAD"
+},
+{
+"cod": "12202",
+"nome": "Questão de Ordem",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Julgado > Questão de Ordem"
+},
+{
+"cod": "12204",
+"nome": "Pedido de Vista",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Pedido de Vista"
+},
+{
+"cod": "15421",
+"nome": "Rejeição de Proposta de Afetação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Rejeição de Proposta de Afetação"
+},
+{
+"cod": "12275",
+"nome": "Retificado",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Retificado"
+},
+{
+"cod": "12205",
+"nome": "Retirado",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Retirado"
+},
+{
+"cod": "12274",
+"nome": "Sobrestado",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Sobrestado"
+},
+{
+"cod": "15422",
+"nome": "Suspensão para Submissão de Proposta de Afetação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Deliberado em Sessão > Suspensão para Submissão de Proposta de Afetação"
+},
+{
+"cod": "137",
+"nome": "Desapensamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Desapensamento"
+},
+{
+"cod": "893",
+"nome": "Desarquivamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Desarquivamento"
+},
+{
+"cod": "12269",
+"nome": "Desentranhamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Desentranhamento"
+},
+{
+"cod": "12270",
+"nome": "Documento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Desentranhamento > Documento"
+},
+{
+"cod": "12271",
+"nome": "Petição",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Desentranhamento > Petição"
+},
+{
+"cod": "11008",
+"nome": "Desmembramento de Feitos",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Desmembramento de Feitos"
+},
+{
+"cod": "12315",
+"nome": "Devolvidos os autos",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Devolvidos os autos"
+},
+{
+"cod": "14091",
+"nome": "Devolvidos os autos após Pedido de Vista",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Devolvidos os autos após Pedido de Vista"
+},
+{
+"cod": "1061",
+"nome": "Disponibilização no Diário da Justiça Eletrônico",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Disponibilização no Diário da Justiça Eletrônico"
+},
+{
+"cod": "12189",
+"nome": "Entrega de Documento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Entrega de Documento"
+},
+{
+"cod": "493",
+"nome": "Entrega em carga/vista",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Entrega em carga/vista"
+},
+{
+"cod": "14739",
+"nome": "Evolução da Classe Processual",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Evolução da Classe Processual"
+},
+{
+"cod": "14737",
+"nome": "Exclusão do Juízo 100% Digital",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Exclusão do Juízo 100% Digital"
+},
+{
+"cod": "11385",
+"nome": "Execução/Cumprimento de Sentença Iniciada (o)",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Execução/Cumprimento de Sentença Iniciada (o)"
+},
+{
+"cod": "60",
+"nome": "Expedição de documento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Expedição de documento"
+},
+{
+"cod": "15000",
+"nome": "Finalizada Tramitação Direta entre MP e Autoridade Policial",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Finalizada Tramitação Direta entre MP e Autoridade Policial"
+},
+{
+"cod": "15531",
+"nome": "Finalizada Tramitação Interna do PIC no MP",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Finalizada Tramitação Interna do PIC no MP"
+},
+{
+"cod": "12655",
+"nome": "Identificada Possível Dissidência Partidária",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Identificada Possível Dissidência Partidária"
+},
+{
+"cod": "12101",
+"nome": "Inclusão do processo para julgamento eletrônico",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Inclusão do processo para julgamento eletrônico"
+},
+{
+"cod": "417",
+"nome": "Inclusão em pauta",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Inclusão em pauta"
+},
+{
+"cod": "14736",
+"nome": "Inclusão no Juízo 100% Digital",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Inclusão no Juízo 100% Digital"
+},
+{
+"cod": "14999",
+"nome": "Iniciada Tramitação Direta entre MP e Autoridade Policial",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Iniciada Tramitação Direta entre MP e Autoridade Policial"
+},
+{
+"cod": "15530",
+"nome": "Iniciada Tramitação Interna do PIC do MP",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Iniciada Tramitação Interna do PIC do MP"
+},
+{
+"cod": "11003",
+"nome": "Início do Cumprimento da Transação Penal",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Início do Cumprimento da Transação Penal"
+},
+{
+"cod": "12263",
+"nome": "Intimação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação"
+},
+{
+"cod": "12264",
+"nome": "Eletrônica",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Eletrônica"
+},
+{
+"cod": "12266",
+"nome": "Confirmada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Eletrônica > Confirmada"
+},
+{
+"cod": "15547",
+"nome": "Erro/Falha na Intimação",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Eletrônica > Erro/Falha na Intimação"
+},
+{
+"cod": "12265",
+"nome": "Expedida/certificada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Eletrônica > Expedida/certificada"
+},
+{
+"cod": "12267",
+"nome": "Em audiência",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Em audiência"
+},
+{
+"cod": "12268",
+"nome": "Em Secretaria",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Em Secretaria"
+},
+{
+"cod": "15729",
+"nome": "Intimação Expedida",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Intimação Expedida"
+},
+{
+"cod": "15728",
+"nome": "Intimação Realizada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Intimação > Intimação Realizada"
+},
+{
+"cod": "67",
+"nome": "Juntada",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Juntada"
+},
+{
+"cod": "581",
+"nome": "Documento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Juntada > Documento"
+},
+{
+"cod": "85",
+"nome": "Petição",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Juntada > Petição"
+},
+{
+"cod": "311",
+"nome": "Leilão ou Praça",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Leilão ou Praça"
+},
+{
+"cod": "14974",
+"nome": "Levantamento da Causa Suspensiva ou de Sobrestamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento"
+},
+{
+"cod": "15414",
+"nome": "Ação Coletiva",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Ação Coletiva"
+},
+{
+"cod": "14982",
+"nome": "Suspensão/Sobrestamento Determinada por Ação de Controle Concentrado de Constitucionalidade  - STF",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Ação de Controle Concentrado de Constitucionalidade  - STF"
+},
+{
+"cod": "14981",
+"nome": "Suspensão/Sobrestamento Determinada por Controvérsia",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Controvérsia"
+},
+{
+"cod": "14977",
+"nome": "Suspensão/Sobrestamento Determinada por Decisão do Presidente do STF - SIRDR",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Decisão do Presidente do STF - SIRDR"
+},
+{
+"cod": "14978",
+"nome": "Suspensão/Sobrestamento Determinada por Decisão do Presidente do STJ - SIRDR",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Decisão do Presidente do STJ - SIRDR"
+},
+{
+"cod": "14983",
+"nome": "Suspensão/Sobrestamento Determinada por Decisão do Presidente do TST - SIRDR",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Decisão do Presidente do TST - SIRDR"
+},
+{
+"cod": "14980",
+"nome": "Suspensão/Sobrestamento Determinada por Grupo de Representativos",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Grupo de Representativos"
+},
+{
+"cod": "14979",
+"nome": "Suspensão/Sobrestamento Determinada por Incidente de Assunção de Competência - IAC",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Incidente de Assunção de Competência - IAC"
+},
+{
+"cod": "14984",
+"nome": "Suspensão/Sobrestamento Determinada por Recurso de Revista Repetitivo",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento Determinada por Recurso de Revista Repetitivo"
+},
+{
+"cod": "14985",
+"nome": "Suspensão/Sobrestamento por Incidente de Resolução de Demandas Repetitivas",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento por Incidente de Resolução de Demandas Repetitivas"
+},
+{
+"cod": "15416",
+"nome": "Suspensão/Sobrestamento por Incidente de Resolução de Demandas Repetitivas do TST",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento por Incidente de Resolução de Demandas Repetitivas do TST"
+},
+{
+"cod": "14976",
+"nome": "Suspensão/Sobrestamento por Recurso Especial Repetitivo",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento por Recurso Especial Repetitivo"
+},
+{
+"cod": "14975",
+"nome": "Suspensão/Sobrestamento por Recurso Extraordinário com Repercussão Geral",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Levantamento da Causa Suspensiva ou de Sobrestamento > Suspensão/Sobrestamento por Recurso Extraordinário com Repercussão Geral"
+},
+{
+"cod": "11384",
+"nome": "Liquidação iniciada",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Liquidação iniciada"
+},
+{
+"cod": "15417",
+"nome": "Migração de Sistema Eletrônico",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Migração de Sistema Eletrônico"
+},
+{
+"cod": "12143",
+"nome": "Mudança de Assunto Processual",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Mudança de Assunto Processual"
+},
+{
+"cod": "10966",
+"nome": "Mudança de Classe Processual",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Mudança de Classe Processual"
+},
+{
+"cod": "12142",
+"nome": "Mudança de Parte",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Mudança de Parte"
+},
+{
+"cod": "12316",
+"nome": "Notificação Inicial",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Notificação Inicial"
+},
+{
+"cod": "12317",
+"nome": "Notificação inicial com liminar",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Notificação inicial com liminar"
+},
+{
+"cod": "15585",
+"nome": "Oficina de Pais",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Oficina de Pais"
+},
+{
+"cod": "12657",
+"nome": "Partido Movimentado",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Partido Movimentado"
+},
+{
+"cod": "12103",
+"nome": "Pauta",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta"
+},
+{
+"cod": "12106",
+"nome": "Adiamento do Julgamento para a Primeira Sessão Seguinte",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Adiamento do Julgamento para a Primeira Sessão Seguinte"
+},
+{
+"cod": "12104",
+"nome": "Inclusão em pauta",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em pauta"
+},
+{
+"cod": "12114",
+"nome": "Para análise da admissão do IAC",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em pauta > Para análise da admissão do IAC"
+},
+{
+"cod": "12111",
+"nome": "Para análise da admissão do IRDR",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em pauta > Para análise da admissão do IRDR"
+},
+{
+"cod": "12110",
+"nome": "Para análise da admissão do recurso repetitivo",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em pauta > Para análise da admissão do recurso repetitivo"
+},
+{
+"cod": "15772",
+"nome": "Para Análise da Relevância da Questão de Direito Federal",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em pauta > Para Análise da Relevância da Questão de Direito Federal"
+},
+{
+"cod": "12108",
+"nome": "Para análise de repercussão geral",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em pauta > Para análise de repercussão geral"
+},
+{
+"cod": "12115",
+"nome": "Para Julgamento",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em pauta > Para Julgamento"
+},
+{
+"cod": "12105",
+"nome": "Inclusão em Pauta de Sessão Virtual",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em Pauta de Sessão Virtual"
+},
+{
+"cod": "12113",
+"nome": "Para análise da admissão do IAC",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em Pauta de Sessão Virtual > Para análise da admissão do IAC"
+},
+{
+"cod": "12112",
+"nome": "Para análise da admissão do IRDR",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em Pauta de Sessão Virtual > Para análise da admissão do IRDR"
+},
+{
+"cod": "12109",
+"nome": "Para análise da admissão do recurso repetitivo",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em Pauta de Sessão Virtual > Para análise da admissão do recurso repetitivo"
+},
+{
+"cod": "15773",
+"nome": "Para Análise da Relevância da Questão de Direito Federal",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em Pauta de Sessão Virtual > Para Análise da Relevância da Questão de Direito Federal"
+},
+{
+"cod": "12107",
+"nome": "Para análise de repercussão geral",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em Pauta de Sessão Virtual > Para análise de repercussão geral"
+},
+{
+"cod": "12116",
+"nome": "Para Julgamento",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Inclusão em Pauta de Sessão Virtual > Para Julgamento"
+},
+{
+"cod": "12309",
+"nome": "Retirada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Pauta > Retirada"
+},
+{
+"cod": "14902",
+"nome": "Perícia",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia"
+},
+{
+"cod": "14901",
+"nome": "Perícia",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia"
+},
+{
+"cod": "14904",
+"nome": "Agendada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia > Agendada"
+},
+{
+"cod": "14906",
+"nome": "Cancelada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia > Cancelada"
+},
+{
+"cod": "14903",
+"nome": "Determinada/Designada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia > Determinada/Designada"
+},
+{
+"cod": "14908",
+"nome": "Não Realizada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia > Não Realizada"
+},
+{
+"cod": "14907",
+"nome": "Reagendada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia > Reagendada"
+},
+{
+"cod": "14905",
+"nome": "Realizada",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Perícia > Realizada"
+},
+{
+"cod": "12215",
+"nome": "Processo devolvido à Secretaria",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Processo devolvido à Secretaria"
+},
+{
+"cod": "12214",
+"nome": "Processo Encaminhado",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Processo Encaminhado"
+},
+{
+"cod": "118",
+"nome": "Protocolo de Petição",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Protocolo de Petição"
+},
+{
+"cod": "92",
+"nome": "Publicação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Publicação"
+},
+{
+"cod": "12759",
+"nome": "Realização de Procedimento Restaurativo",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Realização de Procedimento Restaurativo"
+},
+{
+"cod": "849",
+"nome": "Reativação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Reativação"
+},
+{
+"cod": "15719",
+"nome": "Recebido na Justiça Restaurativa",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Recebido na Justiça Restaurativa"
+},
+{
+"cod": "132",
+"nome": "Recebimento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Recebimento"
+},
+{
+"cod": "12623",
+"nome": "Recebimento de Câmara de Conciliação/Mediação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Recebimento de Câmara de Conciliação/Mediação"
+},
+{
+"cod": "12619",
+"nome": "Recebimento do CEJUSC ou Centros de Conciliação/Mediação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Recebimento do CEJUSC ou Centros de Conciliação/Mediação"
+},
+{
+"cod": "12607",
+"nome": "Recebimento negociação consumidor.gov.br",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Recebimento negociação consumidor.gov.br"
+},
+{
+"cod": "12621",
+"nome": "Recebimento no CEJUSC ou Centros de Conciliação/Mediação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Recebimento no CEJUSC ou Centros de Conciliação/Mediação"
+},
+{
+"cod": "1062",
+"nome": "Redisponibilização no Diário da Justiça Eletrônico",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Redisponibilização no Diário da Justiça Eletrônico"
+},
+{
+"cod": "15092",
+"nome": "Registro de Candidatura",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura"
+},
+{
+"cod": "15100",
+"nome": "Alteração da Data de Nascimento do Candidato",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Alteração da Data de Nascimento do Candidato"
+},
+{
+"cod": "15096",
+"nome": "Alteração da Declaração de Bens",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Alteração da Declaração de Bens"
+},
+{
+"cod": "15098",
+"nome": "Alteração da Foto",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Alteração da Foto"
+},
+{
+"cod": "15097",
+"nome": "Alteração do Nome para Urna",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Alteração do Nome para Urna"
+},
+{
+"cod": "15099",
+"nome": "Alteração do Número do Candidato",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Alteração do Número do Candidato"
+},
+{
+"cod": "15093",
+"nome": "Cancelamento de Diplomação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Cancelamento de Diplomação"
+},
+{
+"cod": "15095",
+"nome": "Diplomação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Diplomação"
+},
+{
+"cod": "15094",
+"nome": "Pendência de Diplomação",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Pendência de Diplomação"
+},
+{
+"cod": "15157",
+"nome": "Registro de Falecimento",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Registro de Falecimento"
+},
+{
+"cod": "15158",
+"nome": "Registro de Renúncia",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Registro de Candidatura > Registro de Renúncia"
+},
+{
+"cod": "123",
+"nome": "Remessa",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa"
+},
+{
+"cod": "15696",
+"nome": "Remessa ao Relator para Diligências",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa ao Relator para Diligências"
+},
+{
+"cod": "12618",
+"nome": "Remessa CEJUSC",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa CEJUSC"
+},
+{
+"cod": "12606",
+"nome": "Remessa negociação consumidor.gov.br",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa negociação consumidor.gov.br"
+},
+{
+"cod": "15718",
+"nome": "Remessa para a Justiça Restaurativa",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa para a Justiça Restaurativa"
+},
+{
+"cod": "15695",
+"nome": "Remessa para Admissibilidade Recursal",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa para Admissibilidade Recursal"
+},
+{
+"cod": "12622",
+"nome": "Remessa para Câmara de Conciliação/Mediação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa para Câmara de Conciliação/Mediação"
+},
+{
+"cod": "12614",
+"nome": "Remessa para o CEJUSC ou Centros de Conciliação/Mediação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Remessa para o CEJUSC ou Centros de Conciliação/Mediação"
+},
+{
+"cod": "928",
+"nome": "Republicação",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Republicação"
+},
+{
+"cod": "12165",
+"nome": "Requisição de Pagamento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento"
+},
+{
+"cod": "12173",
+"nome": "Pequeno Valor",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Pequeno Valor"
+},
+{
+"cod": "12177",
+"nome": "Cancelada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Pequeno Valor > Cancelada"
+},
+{
+"cod": "12174",
+"nome": "Enviada ao Tribunal/Ente Devedor",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Pequeno Valor > Enviada ao Tribunal/Ente Devedor"
+},
+{
+"cod": "12176",
+"nome": "Paga",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Pequeno Valor > Paga"
+},
+{
+"cod": "12175",
+"nome": "Preparada para Envio",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Pequeno Valor > Preparada para Envio"
+},
+{
+"cod": "12178",
+"nome": "Retificada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Pequeno Valor > Retificada"
+},
+{
+"cod": "12179",
+"nome": "Suspensão",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Pequeno Valor > Suspensão"
+},
+{
+"cod": "12166",
+"nome": "Precatório",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Precatório"
+},
+{
+"cod": "12170",
+"nome": "Cancelada",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Precatório > Cancelada"
+},
+{
+"cod": "12167",
+"nome": "Enviada ao Tribunal",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Precatório > Enviada ao Tribunal"
+},
+{
+"cod": "12169",
+"nome": "Paga",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Precatório > Paga"
+},
+{
+"cod": "12168",
+"nome": "Preparada para Envio",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Precatório > Preparada para Envio"
+},
+{
+"cod": "12171",
+"nome": "Retificado",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Precatório > Retificado"
+},
+{
+"cod": "12172",
+"nome": "Suspensão",
+"nivel": 4,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Requisição de Pagamento > Precatório > Suspensão"
+},
+{
+"cod": "14738",
+"nome": "Retificação de Classe Processual",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Retificação de Classe Processual"
+},
+{
+"cod": "11983",
+"nome": "Retificação de movimento",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Retificação de movimento"
+},
+{
+"cod": "897",
+"nome": "Retirada de pauta",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Retirada de pauta"
+},
+{
+"cod": "313",
+"nome": "Sessão do Tribunal do Júri",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Sessão do Tribunal do Júri"
+},
+{
+"cod": "15102",
+"nome": "Sessão Restaurativa",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Sessão Restaurativa"
+},
+{
+"cod": "15715",
+"nome": "Sessão Restaurativa - Encontro",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Sessão Restaurativa > Sessão Restaurativa - Encontro"
+},
+{
+"cod": "15714",
+"nome": "Sessão Restaurativa - Pré-Encontro",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Sessão Restaurativa > Sessão Restaurativa - Pré-Encontro"
+},
+{
+"cod": "15716",
+"nome": "Sessão Restaurativa Pós-Encontro",
+"nivel": 3,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Sessão Restaurativa > Sessão Restaurativa Pós-Encontro"
+},
+{
+"cod": "12658",
+"nome": "Sistema de Candidaturas Fechado",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Sistema de Candidaturas Fechado"
+},
+{
+"cod": "14212",
+"nome": "Sistema de Candidaturas Reaberto",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Sistema de Candidaturas Reaberto"
+},
+{
+"cod": "12659",
+"nome": "Totalização de Eleições Efetuada",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Totalização de Eleições Efetuada"
+},
+{
+"cod": "848",
+"nome": "Trânsito em julgado",
+"nivel": 2,
+"caminho": "Serventuário > Escrivão/Diretor de Secretaria/Secretário Jurídico > Trânsito em julgado"
+},
+{
+"cod": "104",
+"nome": "Oficial de Justiça",
+"nivel": 1,
+"caminho": "Serventuário > Oficial de Justiça"
+},
+{
+"cod": "105",
+"nome": "Devolução",
+"nivel": 2,
+"caminho": "Serventuário > Oficial de Justiça > Devolução"
+},
+{
+"cod": "106",
+"nome": "Mandado",
+"nivel": 3,
+"caminho": "Serventuário > Oficial de Justiça > Devolução > Mandado"
+},
+{
+"cod": "112",
+"nome": "Ofício",
+"nivel": 3,
+"caminho": "Serventuário > Oficial de Justiça > Devolução > Ofício"
+},
+{
+"cod": "115",
+"nome": "Recebimento",
+"nivel": 2,
+"caminho": "Serventuário > Oficial de Justiça > Recebimento"
+},
+{
+"cod": "985",
+"nome": "Mandado",
+"nivel": 3,
+"caminho": "Serventuário > Oficial de Justiça > Recebimento > Mandado"
+},
+{
+"cod": "987",
+"nome": "Ofício",
+"nivel": 3,
+"caminho": "Serventuário > Oficial de Justiça > Recebimento > Ofício"
+}
+]

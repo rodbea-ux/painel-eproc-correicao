@@ -339,11 +339,9 @@ function orientacoesCompetencia(c, M) {
     const temReq = RQ.classesFaz || RQ.abertas.length || (RQ.rg && RQ.rg.registros);
     if (!RQ.locs.length && (fz.length || RQ.abertas.length)) add(temReq ? 'media' : 'baixa', 'Precatórios e RPV sem localizador próprio',
       `A unidade tem competência de ${fz.length ? juntar(fz.map((id) => COMP[id].nome)) : 'Fazenda Pública'}${RQ.classesFaz ? ` (${fmtN(RQ.classesFaz)} cumprimento(s) de sentença contra a Fazenda entre os processos lidos)` : ''}${RQ.abertas.length ? `; há ${fmtN(RQ.abertas.length)} requisição(ões) expedida(s) sem pagamento nos eventos lidos` : ''}${RQ.rg && RQ.rg.registros ? `; o Relatório Geral (filtro “RPV/Precatório: Com Saldo”) mostra ${fmtN(RQ.rg.registros)} processo(s)` : ''}, mas nenhum localizador indica precatório ou RPV.` +
-      (temReq ? '' : ' Não foram encontrados cumprimentos de sentença contra a Fazenda, requisições nos eventos lidos nem processos com saldo de RPV/precatório: a orientação é preventiva.'),
-      (() => { const MOD = modeloRequisicoes(c, M);
-        return 'Criar localizadores por etapa, separando RPV de precatório' + (MOD.length > 1 ? ' e separando também por competência, com o prefixo que a Unidade já usa' : '') + ': ' +
-          MOD.map((m) => `${COMP[m.id].nome}: ${m.linhas.map((l) => `“${l[0]}”`).join(', ')}`).join('; ') +
-          '. Regras: decurso “Por Tempo no Localizador” no aguardo de pagamento da RPV (' + MOD.map((m) => `${m.id === 'jefaz' ? '60 dias, Lei nº 12.153/2009, art. 13, I' : '2 meses, CPC, art. 535, § 3º, II'}`).join('; ') + ') levando a “Verificar pagamento RPV”, e regra pelo evento de pagamento levando a “RPV paga – expedir alvará/transferência”, sempre com o critério “Competência” para não misturar os processos. Modelo completo no card “Precatórios e RPV”.'; })());
+      (temReq ? '' : ' Não foram encontrados cumprimentos de sentença contra a Fazenda, requisições nos eventos lidos nem processos com saldo de RPV/precatório: a recomendação é preventiva.'),
+      'criar localizadores por etapa, separando RPV de precatório, com regra de decurso de prazo para verificar o pagamento.',   // v1.36: sem a lista do modelo sugerido
+      { fund: `Prazo de pagamento da RPV: ${refRpv}.` });
     const mistos = RQ.locs.filter((l) => l.comp === 'misto' && l.qtd);
     if (mistos.length) add('baixa', 'Localizador de RPV/precatório comum ao Juizado e à Vara da Fazenda',
       `${mistos.map((l) => `${nomeLoc(l.nome)} (${fmtN(l.qtd)})`).join('; ')}: reúne processos do Juizado Especial da Fazenda Pública e da Fazenda Pública comum.`,

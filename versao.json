@@ -1,7 +1,7 @@
 {
- "versao": "1.0.35",
+ "versao": "1.0.36",
  "data": "14/12/2026",
  "novidades": [
-  "O item 5.1 do relatório (Precatórios e RPV) não traz mais o “modelo sugerido de localizadores e regras”. O modelo continua disponível no painel, no card de precatórios e RPV."
+  "A recomendação “Precatórios e RPV sem localizador próprio” ficou resumida: “Recomenda-se à Unidade: criar localizadores por etapa, separando RPV de precatório, com regra de decurso de prazo para verificar o pagamento”, com o prazo legal de pagamento da RPV como fundamento. A lista de localizadores do modelo sugerido não aparece mais nessa recomendação."
  ]
 }

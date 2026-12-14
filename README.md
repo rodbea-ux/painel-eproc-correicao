@@ -2,7 +2,7 @@
 
 Extensão do Google Chrome usada pela Corregedoria-Geral da Justiça do TJPR nas correições. Lê, **somente para consulta**, telas do eproc já abertas com o login do próprio usuário e monta, no navegador, o painel da unidade e o relatório correicional (determinações e recomendações).
 
-**Versão atual: 1.0.35** (14/12/2026)
+**Versão atual: 1.0.36** (14/12/2026)
 
 ## Segurança e dados
 
@@ -30,8 +30,8 @@ Quando o painel mostrar o aviso **“Nova versão disponível”**:
 
 Mantendo a mesma pasta, as coletas e as configurações guardadas no navegador continuam.
 
-## Novidades da versão 1.0.35
+## Novidades da versão 1.0.36
 
-- O item 5.1 do relatório (Precatórios e RPV) não traz mais o “modelo sugerido de localizadores e regras”. O modelo continua disponível no painel, no card de precatórios e RPV.
+- A recomendação “Precatórios e RPV sem localizador próprio” ficou resumida: “Recomenda-se à Unidade: criar localizadores por etapa, separando RPV de precatório, com regra de decurso de prazo para verificar o pagamento”, com o prazo legal de pagamento da RPV como fundamento. A lista de localizadores do modelo sugerido não aparece mais nessa recomendação.
 
 O histórico completo está no arquivo `LEIA-ME.txt`, dentro da pasta `extensao`.

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Painel da Unidade - eproc - Correição",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "description": "Lê, somente para consulta, telas do eproc já abertas com o login do usuário e mostra a situação da unidade num painel local.",
   "permissions": [
     "storage",

@@ -1,8 +1,7 @@
 {
- "versao": "1.0.34",
- "data": "07/12/2026",
+ "versao": "1.0.35",
+ "data": "14/12/2026",
  "novidades": [
-  "O título do relatório passou de “INFORMAÇÕES DO EPROC PARA CORREIÇÃO” para “CORREIÇÃO - EPROC” (capa, título da página, rodapé, arquivo do Word e propriedades do documento).",
-  "A seção editável do relatório exportado passou a se chamar “Determinações e recomendações”."
+  "O item 5.1 do relatório (Precatórios e RPV) não traz mais o “modelo sugerido de localizadores e regras”. O modelo continua disponível no painel, no card de precatórios e RPV."
  ]
 }

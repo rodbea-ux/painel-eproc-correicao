@@ -2,7 +2,7 @@
 
 Extensão do Google Chrome usada pela Corregedoria-Geral da Justiça do TJPR nas correições. Lê, **somente para consulta**, telas do eproc já abertas com o login do próprio usuário e monta, no navegador, o painel da unidade e o relatório correicional (determinações e recomendações).
 
-**Versão atual: 1.0.34** (07/12/2026)
+**Versão atual: 1.0.35** (14/12/2026)
 
 ## Segurança e dados
 
@@ -30,9 +30,8 @@ Quando o painel mostrar o aviso **“Nova versão disponível”**:
 
 Mantendo a mesma pasta, as coletas e as configurações guardadas no navegador continuam.
 
-## Novidades da versão 1.0.34
+## Novidades da versão 1.0.35
 
-- O título do relatório passou de “INFORMAÇÕES DO EPROC PARA CORREIÇÃO” para “CORREIÇÃO - EPROC” (capa, título da página, rodapé, arquivo do Word e propriedades do documento).
-- A seção editável do relatório exportado passou a se chamar “Determinações e recomendações”.
+- O item 5.1 do relatório (Precatórios e RPV) não traz mais o “modelo sugerido de localizadores e regras”. O modelo continua disponível no painel, no card de precatórios e RPV.
 
 O histórico completo está no arquivo `LEIA-ME.txt`, dentro da pasta `extensao`.
